@@ -1,0 +1,267 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T04:23+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-11-29T03:06+05:30",
+  "end": "2026-11-30T04:05+05:30"
+ },
+ "counts": {
+  "stories": 9,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1137,
+  "items": 1513
+ },
+ "sources": {
+  "ok": 109,
+  "total": 115,
+  "failed": [
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-11-29",
+  "total": 20,
+  "matched": 0,
+  "misses": [
+   "MSF says Israeli drone strike killed two security guards at Gaza City clinic",
+   "Myanmar military airstrikes kill more than 60 over three days",
+   "United Fidelity Bank of Indiana shut down by OCC, largest US bank failure since 2024",
+   "Explosives depot blast in Asadabad, Kunar kills ten students, wounds 110",
+   "Bus crash near Siguatepeque, Honduras kills nine",
+   "Taiwan holds local elections across 22 cities and counties",
+   "DPP wins 10 of 22 Taiwan local governments, KMT wins 12",
+   "Victoria state election held",
+   "Ben Carroll concedes to Jess Wilson; Liberals win Victoria"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s3: no source published inside the news window",
+  "s3: dropped (didn't pass the fact check)",
+  "sources: 1513 fresh items from 109/115 sources, 25 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 10,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 9,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 3
+   },
+   "problems": [
+    "analogy: The thermostat comparison runs the wrong way. Turning a thermostat dial up makes a room hotter. A rate hike cools prices. The text says the RBI 'turns ",
+    "lesson.apply: numbers not found in the claims: 5000"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 5,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 8,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 4,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 11,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 8,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 6,
+    "primary": 1,
+    "searches": 3,
+    "fetches": 2
+   },
+   "problems": [
+    "for_you.text: It says no direct effect on daily life in India has been reported. No claim supports that. The previous state says India now requires Air Suvidha ",
+    "reel[17]: The line repeats 'no direct effect on daily life has been reported' for India. No claim supports it, and it conflicts with the Air Suvidha 2.0 declara"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 7,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 10
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 28.5,
+  "triage": 31.0,
+  "merge": 4.0,
+  "scout": 20.8,
+  "editor": 110.7,
+  "stories+sections": 910.1
+ },
+ "usage": {
+  "calls": 87,
+  "failures": 0,
+  "cost_usd": 22.356,
+  "seconds": 6807.8,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0302,
+    "seconds": 10.1,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.6905,
+    "seconds": 185.1,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0467,
+    "seconds": 4.0,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.1901,
+    "seconds": 20.8,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4791,
+    "seconds": 110.7,
+    "failures": 0
+   },
+   "research": {
+    "calls": 18,
+    "cost_usd": 3.172,
+    "seconds": 1190.0,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.721,
+    "seconds": 2688.6,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 22,
+    "cost_usd": 1.8175,
+    "seconds": 339.4,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 12,
+    "cost_usd": 5.1707,
+    "seconds": 1235.0,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 13,
+    "cost_usd": 3.0377,
+    "seconds": 1024.4,
+    "failures": 0
+   }
+  }
+ }
+}
