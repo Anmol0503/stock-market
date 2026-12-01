@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T04:35+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-01T03:06+05:30",
+  "end": "2026-12-02T04:06+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1288,
+  "items": 1696
+ },
+ "sources": {
+  "ok": 107,
+  "total": 115,
+  "failed": [
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "ThePrint: ReadTimeout: HTTPSConnectionPool(host='theprint.in', port=443): Read timed out. (read timeout=15)",
+   "Wikipedia 2026-12-01: HTTP 429"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-01",
+  "total": 14,
+  "matched": 0,
+  "misses": [
+   "US airstrike on alleged drug boat in Caribbean kills six, total 246",
+   "26 killed in bus and dumpster truck collision in Satna, Madhya Pradesh",
+   "ICC begins Rodrigo Duterte trial for crimes against humanity",
+   "Paris Court of Appeal upholds Sarkozy conspiracy conviction, five years prison",
+   "Riksdag elects Ulf Kristersson PM for second term"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s6: dropped (didn't pass the fact check)",
+  "s9: dropped (didn't pass the fact check)",
+  "s9: 2 undated non-official source(s) kept, flagged",
+  "sources: 1696 fresh items from 107/115 sources, 14 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 24,
+    "sites": 11,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 11
+   },
+   "problems": [
+    "history.timeline[0]: The entry is dated '1971' and says the commission took the Lok Sabha from 522 to 542 seats. Claim k19 only says the commission used the 197"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 13,
+    "primary": 6,
+    "searches": 8,
+    "fetches": 11
+   },
+   "problems": [
+    "lesson: The lesson is 584 words. The target range is 180–520, so it needs trimming. This is an automatic check, and it is real.",
+    "reel: The narration is 1078 words. The target is 450–950, so it needs trimming. This is an automatic check, and it is real.",
+    "lesson: 584 words; the lesson should be 180–520",
+    "reel: narration 1078 words; aim for 450–950"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 1,
+    "searches": 6,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 11,
+    "primary": 1,
+    "searches": 10,
+    "fetches": 9
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 11,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 6
+   },
+   "problems": [
+    "history: The history block says 'From then on, Hormuz was Iran's main lever.' The reel repeats it: 'That became Iran's main lever.' The claims only say Iran kep",
+    "reel[4]: The line 'That became Iran's main lever' is not supported by the claims. They only quote Araghchi on Hormuz and say Iran kept restricting the strait."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "demote",
+   "research": {
+    "claims": 14,
+    "sites": 6,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 4
+   },
+   "problems": [
+    "for_you: The text says there is 'no direct effect on prices, jobs or daily life in India'. No claim supports that. It also contradicts the same paragraph, which"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 6,
+    "primary": 2,
+    "searches": 6,
+    "fetches": 9
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 8,
+    "primary": 5,
+    "searches": 6,
+    "fetches": 5
+   },
+   "problems": [
+    "so_far / history: The text calls the Cloud One breach, the DWP outage and the Canadian intrusions a single 'wave' of intrusions. The claims don't link them, and"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "demote",
+   "research": {
+    "claims": 20,
+    "sites": 5,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 6
+   },
+   "problems": [
+    "for_you: The claim that there is 'no direct effect on prices, jobs or rules in India now' has no support in the claims, which don't mention India. The reel repe"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 24,
+    "sites": 10,
+    "primary": 3,
+    "searches": 8,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "r1",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 10,
+    "primary": 1,
+    "searches": 3,
+    "fetches": 5
+   },
+   "problems": [
+    "lesson.steps[3]: The claims give only the dates of the revisional round (5–9 Jan). They don't say it records births, deaths or other changes up to the reference",
+    "facts:numbers: numbers not found in the claims: 55"
+   ],
+   "error": null
+  },
+  {
+   "slot": "r2",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 10,
+    "primary": 3,
+    "searches": 6,
+    "fetches": 5
+   },
+   "problems": [
+    "lesson.apply: It says Tumaini is running the group-comparison design from the lesson. The claims say Tumaini uses ring vaccination of high-risk contacts and tes",
+    "reel[19]: 'So Tumaini is running the comparison we just learned, for Ervebo and for Oxford's vaccine' states a comparison design that the claims don't support."
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 41.9,
+  "triage": 30.0,
+  "merge": 3.6,
+  "scout": 14.2,
+  "editor": 98.9,
+  "stories+sections": 1538.8
+ },
+ "usage": {
+  "calls": 99,
+  "failures": 0,
+  "cost_usd": 26.892,
+  "seconds": 8292.2,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0241,
+    "seconds": 8.1,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7148,
+    "seconds": 185.6,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0459,
+    "seconds": 3.6,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.1293,
+    "seconds": 14.2,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4628,
+    "seconds": 98.9,
+    "failures": 0
+   },
+   "research": {
+    "calls": 21,
+    "cost_usd": 3.9324,
+    "seconds": 1431.2,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 12,
+    "cost_usd": 9.6677,
+    "seconds": 3475.9,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 26,
+    "cost_usd": 2.1616,
+    "seconds": 389.2,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 14,
+    "cost_usd": 6.4144,
+    "seconds": 1565.8,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 14,
+    "cost_usd": 3.3391,
+    "seconds": 1119.5,
+    "failures": 0
+   }
+  }
+ }
+}
