@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T04:23+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-04T03:05+05:30",
+  "end": "2026-12-05T04:05+05:30"
+ },
+ "counts": {
+  "stories": 9,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1036,
+  "items": 1341
+ },
+ "sources": {
+  "ok": 90,
+  "total": 115,
+  "failed": [
+   "Beat: Central banks: HTTP 503",
+   "Beat: Elections: HTTP 503",
+   "Beat: Global health: HTTP 503",
+   "Beat: India's neighbours: HTTP 503",
+   "Beat: Parliament: HTTP 503",
+   "Beat: Rail, flights & travel: HTTP 503",
+   "Beat: Telecom & internet: HTTP 503",
+   "Beat: UPI & payments: HTTP 503",
+   "Beat: World elections: HTTP 503",
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "GN — India prices & alerts: HTTP 503",
+   "Google News — Business: HTTP 503",
+   "Google News — F1 driver market: HTTP 503",
+   "Google News — Health: HTTP 503",
+   "Google News — Science: HTTP 503",
+   "Google News — Technology: HTTP 503",
+   "Google News — World: HTTP 503",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "Reuters (Google News, 24h): HTTP 503",
+   "Wikipedia 2026-12-04: HTTP 429"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-04",
+  "total": 14,
+  "matched": 2,
+  "misses": [
+   "Houthi attack on Saudi naval base kills four senior Syrian officers incl. navy commander",
+   "Saudi forces intercept Houthi missile aimed at Riyadh, four injured",
+   "Denmark signs agreement to join France's nuclear deterrence",
+   "South Korea Supreme Court upholds Kim Keon Hee five-year sentence",
+   "Ethiopia parliament approves shift to presidential system; Abiy to become president 2027"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s7: source dated in the future (https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise)",
+  "s7: dropped (didn't pass the fact check)",
+  "sources: 1341 fresh items from 90/115 sources, 14 Wikipedia events, 2 market quotes",
+  "s5: reel stays in English (scene 12: numbers not in the English script or the story: 289000)",
+  "s7: reel stays in English (scene 12: numbers not in the English script or the story: 48000)"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 9,
+    "primary": 1,
+    "searches": 2,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 13,
+    "sites": 9,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 4
+   },
+   "problems": [
+    "lesson.apply: It says the symptoms 'fit methanol poisoning'. No claim links these symptoms to methanol, and the claims say methanol was not confirmed. Remove th"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 9,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [
+    "history: \"That was its first big cash crisis\" isn't in the claims. They only say a 2014 cash crunch grounded planes and cancelled flights in December 2014.",
+    "history: \"The 2015 deal also came back to bite\" links the October 2026 ₹144.5 crore owed to Maran/KAL to the 2015 stake purchase. The claims don't give that cau"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 6
+   },
+   "problems": [
+    "numbers[2]: The meaning says the zero-tax route 'lasted until the 2016 protocol'. The claims say the protocol only covered shares acquired on or after 1 April 2"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 10,
+    "primary": 3,
+    "searches": 7,
+    "fetches": 11
+   },
+   "problems": [
+    "misconception.fact: The text says Hausfather described the hot month as 'boosted by El Niño'. Claim k3 only has him saying one hot month does not breach the tar"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 9,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 5
+   },
+   "problems": [
+    "misconception.fact; check.options[0]; reel (views chapter, 'widely adapted'): The claims say Artex was 'adapted by malicious hackers' and linked to attacks on f",
+    "history.text: 'That put automated break-ins within reach of many more attackers' isn't in the claims. They say only that the tool is public and was adapted by m",
+    "views[2] (Donald Trump): 'Played down the spying concern' is the explainer's own reading. The claims give only the quote 'We spy on China, they spy on us.' Give",
+    "numbers[1]: 'A sign of how widely the tool spread' is an inference. The claims say only that researchers found over 1,600 exposed consoles. The reel line 'The t"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 9,
+    "primary": 1,
+    "searches": 9,
+    "fetches": 8
+   },
+   "problems": [
+    "lesson.apply: It says Anthropic's result is 'weaker than our maths trick'. The claims give no size for Anthropic's speed-up, and the example's 10× figure is ass"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 8,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 5
+   },
+   "problems": [
+    "numbers[1] (200 Boeing jets): The line 'the industry had discussed about 500' isn't in any claim. k10 only says Trump said China would order 200 Boeing jets.",
+    "reel[11]: The reel repeats 'The industry had discussed about five hundred.' No claim supports this figure."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 5,
+    "primary": 0,
+    "searches": 1,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 11,
+    "primary": 0,
+    "searches": 8,
+    "fetches": 11
+   },
+   "problems": [
+    "takeaways: Says the roughly $158 billion 'goes to family-run foundations'. The claims say only that the children decide where the remaining stock is donated by "
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 63.1,
+  "triage": 29.4,
+  "merge": 3.9,
+  "scout": 27.6,
+  "editor": 90.9,
+  "stories+sections": 882.0
+ },
+ "usage": {
+  "calls": 83,
+  "failures": 0,
+  "cost_usd": 21.438,
+  "seconds": 6581.7,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0237,
+    "seconds": 7.8,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7181,
+    "seconds": 189.2,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0479,
+    "seconds": 3.9,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.1569,
+    "seconds": 27.6,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4356,
+    "seconds": 90.9,
+    "failures": 0
+   },
+   "research": {
+    "calls": 15,
+    "cost_usd": 2.9651,
+    "seconds": 1150.9,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.471,
+    "seconds": 2620.4,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 21,
+    "cost_usd": 1.7159,
+    "seconds": 316.4,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 11,
+    "cost_usd": 4.5766,
+    "seconds": 1054.9,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 14,
+    "cost_usd": 3.3281,
+    "seconds": 1119.6,
+    "failures": 0
+   }
+  }
+ }
+}
