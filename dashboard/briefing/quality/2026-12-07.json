@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T04:25+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-06T03:05+05:30",
+  "end": "2026-12-07T04:05+05:30"
+ },
+ "counts": {
+  "stories": 8,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 834,
+  "items": 1104
+ },
+ "sources": {
+  "ok": 85,
+  "total": 115,
+  "failed": [
+   "Beat: AI companies: HTTP 503",
+   "Beat: Climate: HTTP 503",
+   "Beat: Defence & security: HTTP 503",
+   "Beat: Disasters: HTTP 503",
+   "Beat: Elections: HTTP 503",
+   "Beat: Exams & jobs: HTTP 503",
+   "Beat: Fuel, LPG & prices: HTTP 503",
+   "Beat: Global health: HTTP 503",
+   "Beat: Health in India: HTTP 503",
+   "Beat: IMD weather & air: HTTP 503",
+   "Beat: India's neighbours: HTTP 503",
+   "Beat: Oil & commodities: HTTP 503",
+   "Beat: Supreme Court & High Courts: HTTP 503",
+   "Beat: Telecom & internet: HTTP 503",
+   "Beat: World elections: HTTP 503",
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "Cricbuzz (Google News): HTTP 429",
+   "GN — Cricket drama/controversy: HTTP 503",
+   "GN — Cricket lives/retire/comeback: HTTP 503",
+   "GN — Markets global: HTTP 503",
+   "Google News — India nation: HTTP 503",
+   "Google News — Science: HTTP 503",
+   "Google News — World: HTTP 503",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "Reuters (Google News, 24h): HTTP 503"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-06",
+  "total": 7,
+  "matched": 1,
+  "misses": [
+   "Nidal Hasan executed by US Army firing squad for Fort Hood shooting",
+   "Bus and taxi collision kills ten in Kassanda District, Uganda",
+   "Gambia presidential election: Barrow vs Darboe and Bensouda"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s1: 1 undated non-official source(s) kept, flagged",
+  "s2: 1 undated non-official source(s) kept, flagged",
+  "s3: 1 undated non-official source(s) kept, flagged",
+  "s5: source dated in the future (https://www.ibtimes.co.in/us-h-1b-visa-audit-6-things-indian-it-professionals-employees-green-card-applicants-need-know-908956)",
+  "s5: dropped (didn't pass the fact check)",
+  "s9: no source published inside the news window",
+  "s10: dropped (didn't pass the fact check)",
+  "sources: 1104 fresh items from 85/115 sources, 15 Wikipedia events, 2 market quotes",
+  "s7: reel stays in English (scene 7: numbers not in the English script or the story: 75)"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 11,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 12
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 6,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 6
+   },
+   "problems": [
+    "views[2] (United Torah Judaism): The claims say UTJ has not joined and that 'weighty issues' remain unresolved. They don't say it 'will not join' while those is",
+    "reel[17] (views): The reel says UTJ 'won't join until the draft and religious education are settled', and the on-screen text says 'No deal until draft and educa"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 4,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 6,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 8
+   },
+   "problems": [
+    "views[3] / reel[18]: The claims only say 'an analyst' wrote in Asia Times (k20). They don't name Faisal Mahmud, so the name is unsupported. Use 'an Asia Times a",
+    "reel: narration 1088 words; aim for 450–950",
+    "reel[18]: scene narration over 60 words",
+    "reel: narration 1088 words; aim for 450–950"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 13,
+    "sites": 6,
+    "primary": 1,
+    "searches": 3,
+    "fetches": 4
+   },
+   "problems": [
+    "takeaways: Says 'Indians get about 70% of H-1B approvals' as a flat present-tense fact. The claim says roughly 70% in FY2025, as cited by one outlet. Add the ye",
+    "reel[0]: The hook says 'About seven in every ten H-1B visa approvals go to Indians' with no FY2025 date and no 'one outlet' caveat. The claim is a single outlet",
+    "reel[19]: The outro repeats 'Indians get about seventy per cent of H-1B approvals' without the FY2025 date or the single-outlet attribution."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 10,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 13,
+    "primary": 1,
+    "searches": 7,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 11,
+    "primary": 1,
+    "searches": 7,
+    "fetches": 8
+   },
+   "problems": [
+    "lesson.steps[3]: The text says agencies called the findings 'not an immediate, widespread threat' because a weakness may still need huge computing power. The cl"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 12,
+    "primary": 2,
+    "searches": 10,
+    "fetches": 11
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 8,
+    "primary": 8,
+    "searches": 6,
+    "fetches": 9
+   },
+   "problems": [
+    "history: The timeline entry \"Early 20th century\" has no year. Give Gilbert Walker's identification of the Southern Oscillation a specific year. The claims only ",
+    "numbers[0]: The 2015–16 record of 2.75°C does not appear in any claim, so it is unsupported. The reel big_number line repeats it.",
+    "lesson.practice: The practice question and answer depend on a 2015–16 record of 2.75°C, which no claim supports. The subtraction (3.8 − 2.75 = 1.05) is correct,",
+    "reel[10]: The reel says the 2015–16 record was 2.75°C. No claim supports this figure."
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 48.7,
+  "triage": 27.1,
+  "merge": 4.1,
+  "scout": 34.8,
+  "editor": 112.3,
+  "stories+sections": 987.5
+ },
+ "usage": {
+  "calls": 88,
+  "failures": 0,
+  "cost_usd": 23.339,
+  "seconds": 7087.9,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0158,
+    "seconds": 5.0,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7005,
+    "seconds": 185.1,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0451,
+    "seconds": 4.1,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.3386,
+    "seconds": 34.8,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4833,
+    "seconds": 112.3,
+    "failures": 0
+   },
+   "research": {
+    "calls": 17,
+    "cost_usd": 3.6273,
+    "seconds": 1249.5,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 8.0019,
+    "seconds": 2889.5,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 21,
+    "cost_usd": 1.7589,
+    "seconds": 312.4,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 11,
+    "cost_usd": 4.5297,
+    "seconds": 1011.0,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 17,
+    "cost_usd": 3.8385,
+    "seconds": 1284.3,
+    "failures": 0
+   }
+  }
+ }
+}
