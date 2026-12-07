@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T04:24+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-07T03:05+05:30",
+  "end": "2026-12-08T04:05+05:30"
+ },
+ "counts": {
+  "stories": 9,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1246,
+  "items": 1634
+ },
+ "sources": {
+  "ok": 107,
+  "total": 115,
+  "failed": [
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "RBI Press: HTTP 418"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-07",
+  "total": 20,
+  "matched": 1,
+  "misses": [
+   "Israeli airstrike in Gaza City kills Al-Qassam commander Nafez Sabih and five others",
+   "Gunmen kill at least 72 in attacks across Plateau State, Nigeria",
+   "Landslide kills five children in Santo Domingo de los Tsáchilas, Ecuador",
+   "Bus overturns between Guelmim and Tiznit, Morocco, killing ten",
+   "Market building section collapses in Singosari, Malang, Indonesia, killing two",
+   "Gambia electoral commission declares Adama Barrow winner of third term",
+   "Kimi Antonelli wins 2026 F1 Drivers' Championship; Mercedes takes constructors'"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s1: reel script failed checks, no video (relative date in narration)",
+  "s4: 1 undated non-official source(s) kept, flagged",
+  "s6: source dated in the future (https://bytewire.news/houthis-strike-riyadhs-al-faisaliah-tower-and-farasan-island-power-plant-escalating-cross-border-attacks/)",
+  "s6: dropped (didn't pass the fact check)",
+  "sources: 1634 fresh items from 107/115 sources, 25 Wikipedia events, 2 market quotes",
+  "s1: reel stays in English (scene 3: `say` has a relative date; use the absolute date)"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 6,
+    "primary": 8,
+    "searches": 3,
+    "fetches": 7
+   },
+   "problems": [
+    "history: The claims say Nipah was first identified in a 1998–99 Malaysian outbreak among pig farmers. They don't say that outbreak 'showed the virus could jump ",
+    "dates: relative date 'Today': use an absolute date",
+    "reel[2]: relative date in narration"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 7,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 13,
+    "sites": 11,
+    "primary": 1,
+    "searches": 5,
+    "fetches": 1
+   },
+   "problems": [
+    "lesson.apply: numbers not found in the claims: 80000"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 7,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 5
+   },
+   "problems": [
+    "for_you.text: It calls Mamata Banerjee West Bengal's Chief Minister in the present tense. The claim (k9) calls her West Bengal's 'then-Chief Minister'. This sug",
+    "players[3]: It lists Mamata Banerjee as 'West Bengal Chief Minister', but k9 describes her as the 'then-Chief Minister'. The same wording appears in the reel pl",
+    "next.unknowns[3]: 'When Tarique Rahman might visit India' has no support in the claims, which mention no planned visit. The reel repeats it. It adds a new threa",
+    "reel[7]: Scene narration is over 60 words (automatic check)."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 8,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 11
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 9,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 4
+   },
+   "problems": [
+    "lesson.apply: It says 'checks were rushed' as if that happened. The claims say only that CENTCOM described crowded, high-threat air operations. Nothing says che"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 9,
+    "primary": 3,
+    "searches": 3,
+    "fetches": 8
+   },
+   "problems": [
+    "reel: 23 scenes; aim for 12–22",
+    "reel: 23 scenes; aim for 12–22"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 6,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 12
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 2,
+    "searches": 6,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 4,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 8
+   },
+   "problems": [
+    "reel[2]: The line says it was Verstappen's sixth Abu Dhabi win and that it broke Hamilton's record of five. The body blocks (what_happened, players, numbers) ne",
+    "reel[3]: The lap-by-lap detail is not in any body block. This covers the lap 14 stop, the second stop on fresher softs, the passes on Russell (lap 41) and Anton",
+    "reel[13]: The line gives career totals of seven poles, twenty-one podiums and forty-seven starts. No body block or number block includes these (only 10 wins app",
+    "reel[7]: The line says cars became smaller and lighter. The so_far block and the terms do not mention this. Only active aero replacing DRS appears in the terms."
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.4,
+  "triage": 30.7,
+  "merge": 3.8,
+  "scout": 27.3,
+  "editor": 115.7,
+  "stories+sections": 939.6
+ },
+ "usage": {
+  "calls": 81,
+  "failures": 0,
+  "cost_usd": 20.407,
+  "seconds": 6246.3,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0295,
+    "seconds": 9.1,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7039,
+    "seconds": 182.7,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0457,
+    "seconds": 3.7,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.3436,
+    "seconds": 27.3,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4957,
+    "seconds": 115.7,
+    "failures": 0
+   },
+   "research": {
+    "calls": 17,
+    "cost_usd": 3.036,
+    "seconds": 1100.9,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 6.9048,
+    "seconds": 2521.1,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 19,
+    "cost_usd": 1.5615,
+    "seconds": 268.7,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 9,
+    "cost_usd": 3.7969,
+    "seconds": 868.6,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 14,
+    "cost_usd": 3.4892,
+    "seconds": 1148.7,
+    "failures": 0
+   }
+  }
+ }
+}
