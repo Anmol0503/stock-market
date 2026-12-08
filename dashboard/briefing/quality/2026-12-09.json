@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T04:24+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-08T03:05+05:30",
+  "end": "2026-12-09T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1300,
+  "items": 1667
+ },
+ "sources": {
+  "ok": 107,
+  "total": 115,
+  "failed": [
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "Wikipedia 2026-12-08: HTTP 429"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-08",
+  "total": 16,
+  "matched": 0,
+  "misses": [
+   "Houthis say Saudi airstrikes killed nine in Yemen after drone strike on Al Faisaliah Tower in Riyadh",
+   "Pakistan airstrikes on security outpost in Nimruz, Afghanistan kill at least three",
+   "Clashes in Baidoa, Somalia between government forces and Laftagareen loyalists, nearly 200 dead",
+   "Ecuador floods and landslides from El Niño rains kill at least nine, up to 12 missing in San Vicente",
+   "Illegal gold mine collapse in Lilongwe, Malawi kills six",
+   "Nine suspected Indian drones violate Bangladeshi airspace",
+   "Arson attack in Mabalacat, Pampanga, Philippines kills seven including four children",
+   "Northern Cyprus election: Republican Turkish Party wins 25 of 50 seats, one short of majority"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "sources: 1667 fresh items from 107/115 sources, 16 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 5,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 12,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 11
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 8,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 6,
+    "primary": 0,
+    "searches": 1,
+    "fetches": 2
+   },
+   "problems": [
+    "history: The text says using 2011 data 'avoids that wait'. The reel repeats it as the reason for using the old census ('Why the old census?'). The claims only s",
+    "facts:numbers: numbers not found in the claims: 69"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 12,
+    "sites": 3,
+    "primary": 0,
+    "searches": 0,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 6,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 6,
+    "primary": 2,
+    "searches": 2,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 10,
+    "primary": 0,
+    "searches": 7,
+    "fetches": 9
+   },
+   "problems": [
+    "next.unknowns[1]: The claims don't say the 'high-risk' jurisdictions list will come later by delegated act. k8 only mentions 'high-risk suppliers' and activatio",
+    "next.unknowns[3]: The claims don't support 'no deficit or growth targets were seen'. k14 and k15 don't mention targets. Cut this, or say only that the exact wor"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 11,
+    "primary": 1,
+    "searches": 7,
+    "fetches": 9
+   },
+   "problems": [
+    "reel[19]: The reel says the Nifty stayed in a narrow range near 26,000. No block or lesson says this. It comes from k17, which the blocks never use. Cut the lin",
+    "reel[8]: The reel says many foreign holders of US shares are in Asia. The claims give only the total foreign holdings ($17 trillion, up 97% since 2019) and Asia"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 5,
+    "primary": 0,
+    "searches": 8,
+    "fetches": 7
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 40.9,
+  "triage": 30.9,
+  "merge": 4.9,
+  "scout": 34.4,
+  "editor": 88.6,
+  "stories+sections": 927.8
+ },
+ "usage": {
+  "calls": 85,
+  "failures": 0,
+  "cost_usd": 21.751,
+  "seconds": 6514.4,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0264,
+    "seconds": 8.1,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7204,
+    "seconds": 187.2,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0455,
+    "seconds": 4.9,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.4112,
+    "seconds": 34.4,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4537,
+    "seconds": 88.6,
+    "failures": 0
+   },
+   "research": {
+    "calls": 19,
+    "cost_usd": 3.1274,
+    "seconds": 1134.8,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.74,
+    "seconds": 2697.9,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 20,
+    "cost_usd": 1.6239,
+    "seconds": 282.7,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 10,
+    "cost_usd": 4.2368,
+    "seconds": 977.8,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 14,
+    "cost_usd": 3.3659,
+    "seconds": 1098.7,
+    "failures": 0
+   }
+  }
+ }
+}
