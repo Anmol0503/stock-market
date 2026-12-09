@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T04:23+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-09T03:05+05:30",
+  "end": "2026-12-10T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1285,
+  "items": 1646
+ },
+ "sources": {
+  "ok": 107,
+  "total": 115,
+  "failed": [
+   "Beat: China: HTTP 429",
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-09",
+  "total": 14,
+  "matched": 1,
+  "misses": [
+   "Boat overturns in river in Bihar, nine killed including five children"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s4: 2 undated non-official source(s) kept, flagged",
+  "s5: 1 undated non-official source(s) kept, flagged",
+  "sources: 1646 fresh items from 107/115 sources, 26 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 12,
+    "primary": 1,
+    "searches": 8,
+    "fetches": 13
+   },
+   "problems": [
+    "lesson.apply: The claims don't say the Fed judged that 4.0% unemployment meant the economy 'could bear dearer loans'. Warsh only said the labour market looks qu",
+    "next.text: 'A hot reading would strengthen the case for the 2027 hikes' is the writer's own prediction. No claim links the November CPI figure to the 2027 hikes"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 8,
+    "primary": 6,
+    "searches": 6,
+    "fetches": 4
+   },
+   "problems": [
+    "history: Says Greer made his suggestion 'after talks in Delhi'. The claim's excerpt says the talks followed Greer's suggestion, so the order is reversed.",
+    "so_far / numbers[2] / reel bar chart / practice: The 'current rate is 10%' figure has no supporting claim. k13 gives only 17% vs 25%. The 10% appears only in th",
+    "reel: Narration is 1072 words, over the 450–950 aim.",
+    "reel[5]: Scene narration is over 60 words."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 5,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [
+    "lesson.practice: The answer says the Doha ceasefire collapsed because rebels attacked again and the blame restarted the cycle. The claims only say clashes resum",
+    "reel[3]: The reel says a local official said two drones were shot down. The what_happened block doesn't say this, so the reel adds a point the blocks don't supp",
+    "reel[14]: 'The heavier cost falls on civilians' is a new conclusion that the claims don't support. Comparing a year of UN civilian deaths with one strike's thre"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 12,
+    "primary": 0,
+    "searches": 7,
+    "fetches": 8
+   },
+   "problems": [
+    "next.text / next.dates / next.unknowns: The claims never give 16 December as Hasina's return date. k14 says only that she will fight the case on returning. The ",
+    "thread_summary: Says Hasina \"plans to return on 16 December\". No claim gives that date.",
+    "state_facts[5]: Cites k14 for \"announced return 16 December\". k14 has no such date.",
+    "reel[18]: The \"What to watch\" line says Hasina announced 16 December as her return date, and the timeline shows \"16 Dec 2026 Hasina's announced return date\". Ne"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 11,
+    "primary": 1,
+    "searches": 5,
+    "fetches": 9
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 9,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 2
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 14,
+    "primary": 1,
+    "searches": 8,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 10,
+    "primary": 5,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 7,
+    "primary": 6,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 28.9,
+  "triage": 27.6,
+  "merge": 4.1,
+  "scout": 24.3,
+  "editor": 89.2,
+  "stories+sections": 887.0
+ },
+ "usage": {
+  "calls": 85,
+  "failures": 0,
+  "cost_usd": 22.079,
+  "seconds": 6470.2,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0225,
+    "seconds": 6.7,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7289,
+    "seconds": 185.9,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0472,
+    "seconds": 4.0,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.191,
+    "seconds": 24.3,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4482,
+    "seconds": 89.2,
+    "failures": 0
+   },
+   "research": {
+    "calls": 15,
+    "cost_usd": 3.016,
+    "seconds": 1012.6,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.4382,
+    "seconds": 2597.7,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 22,
+    "cost_usd": 1.7953,
+    "seconds": 306.7,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 12,
+    "cost_usd": 4.9126,
+    "seconds": 1105.1,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 14,
+    "cost_usd": 3.4791,
+    "seconds": 1138.0,
+    "failures": 0
+   }
+  }
+ }
+}
