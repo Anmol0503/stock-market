@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "bootstrapped": "2026-11-02",
  "threads": [
   {
@@ -1056,39 +1056,39 @@
    "section": "tech_ai",
    "status": "active",
    "opened": "2026-11-22",
-   "last_covered": "2026-12-10",
-   "days": 11,
-   "summary": "AI labs reported weaknesses in some cryptography maths in late 2026; US agencies called it no immediate, widespread threat on 2 December. On 9 December 2026 the RBI's Q-SAFE committee published its SETU roadmap: inventories in 2027, priority migration in 2028, wider post-quantum use by 2029. It is a non-binding consultation; feedback closes 22 December 2026. Only 16% of 80 surveyed entities had assessed quantum risk.",
+   "last_covered": "2026-12-11",
+   "days": 12,
+   "summary": "Anthropic and OpenAI say they separately found weaknesses in encryption maths, believed to be elliptic curve cryptography; details are undisclosed and both call them no immediate threat (joint statement, 5 Dec 2026). RSA-2048 reportedly intact. Anthropic restricted Claude's code-breaking use. NSA urged faster post-quantum migration (2 Dec); Mozilla sped up Firefox upgrades (3 Dec). ECB's Elderson (9 Dec) told banks to plan migration, with no deadline. RBI Q-SAFE draft runs to 2029; feedback closes 22 Dec 2026.",
    "last_state": [
     {
-     "fact": "Q-SAFE report published 9 Dec 2026: 21 recommendations, SETU roadmap, quantum-ready by 2029",
-     "url": "https://www.aninews.in/news/business/rbi-panel-proposes-21-point-roadmap-to-make-financial-sector-quantum-ready-by-202920261209141100/",
-     "published": "2026-12-09T12:00:00+05:30"
+     "fact": "Weakness believed to be in elliptic curve cryptography; nature and methods undisclosed",
+     "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+     "published": "2026-12-09T23:16:13+00:00"
     },
     {
-     "fact": "Status: consultation draft, not binding; feedback until 22 Dec 2026; coverage not yet defined",
-     "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
-     "published": "2026-12-09T12:00:00+05:30"
+     "fact": "Anthropic and OpenAI joint statement, 5 Dec 2026: not an immediate threat to the public",
+     "url": "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development",
+     "published": "2026-12-09T20:04:07+00:00"
     },
     {
-     "fact": "Milestones: 2027 governance and inventories; 2028 high-priority migration; 2029 wider adoption",
-     "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
-     "published": "2026-12-09T12:00:00+05:30"
+     "fact": "RSA-2048 reportedly intact; only smaller experimental RSA keys broken in labs",
+     "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+     "published": "2026-12-09T23:16:13+00:00"
     },
     {
-     "fact": "Survey of 80 entities: 16% assessed quantum impact, 33% have inventory, 14% automated tools",
-     "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
-     "published": "2026-12-09T12:00:00+05:30"
+     "fact": "Anthropic policy: Claude may not help defeat real-world encryption or build new code-breaking methods",
+     "url": "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development",
+     "published": "2026-12-09T20:04:07+00:00"
     },
     {
-     "fact": "83% of surveyed entities use RSA; 39% use DES or 3DES",
-     "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
-     "published": "2026-12-09T12:00:00+05:30"
+     "fact": "ECB (Elderson, 9 Dec 2026): no formal post-quantum deadline; banks told to build roadmaps",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+     "published": "2026-12-09T17:30:00+00:00"
     },
     {
-     "fact": "Proposed lab and fund do not exist, no amounts; no customer action mentioned",
-     "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
-     "published": "2026-12-09T12:00:00+05:30"
+     "fact": "RBI Q-SAFE draft: feedback closes 22 Dec 2026",
+     "url": "https://www.thehindubusinessline.com/opinion/can-ai-provide-a-master-key-to-our-digital-world/article71796440.ece",
+     "published": "2026-12-09T15:52:36+00:00"
     }
    ],
    "timeline": [
@@ -1157,12 +1157,22 @@
      "text": "New: on 9 December 2026 the RBI's Q-SAFE committee published a 21-recommendation roadmap for a quantum-ready financial sector by 2029, with survey data showing wide gaps. Feedback runs until 22 December 2026.",
      "edition": "2026-12-10",
      "item": "s5"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "New since 9 December: reports say the weakness is believed to be in elliptic curve cryptography, RSA-2048 reportedly held, Anthropic barred Claude from code-breaking work, and the ECB told banks to plan migration now.",
+     "edition": "2026-12-11",
+     "item": "s4"
     }
    ],
    "watch": [
     {
      "date": "2026-12-22",
-     "what": "Last day for feedback on the RBI Q-SAFE consultation report"
+     "what": "Feedback on the RBI Q-SAFE draft roadmap closes"
+    },
+    {
+     "date": "2027-03-31",
+     "what": "End of Q1 2027: ECB's planned public communication on AI-enabled cyber threats, after an early-2027 workshop with banks"
     }
    ],
    "keywords": [
@@ -1173,47 +1183,47 @@
     "anonymous",
     "anthropic",
     "assisted",
+    "believed",
     "certified",
     "checkers",
     "checking",
-    "computer",
-    "computers"
+    "computer"
    ],
    "resolution": null,
    "before_today": {
-    "date": "2026-12-10",
-    "days": 10,
-    "summary": "On 5 December 2026 OpenAI and Anthropic said their unreleased models found weaknesses in some internet cryptography maths, naming none; on 2 December US agencies called AI discoveries no immediate, widespread threat and urged faster post-quantum migration. On 6 December Reuters reported the NSA is weighing curbs: clearances, probing limits, early NSA access. Reuters' sources say Anthropic's work is on hold and Google's halted; The Information reported OpenAI paused. India reportedly alerted Aadhaar and NPCI. Bitcoin price reports conflict; omitted.",
+    "date": "2026-12-11",
+    "days": 11,
+    "summary": "AI labs reported weaknesses in some cryptography maths in late 2026; US agencies called it no immediate, widespread threat on 2 December. On 9 December 2026 the RBI's Q-SAFE committee published its SETU roadmap: inventories in 2027, priority migration in 2028, wider post-quantum use by 2029. It is a non-binding consultation; feedback closes 22 December 2026. Only 16% of 80 surveyed entities had assessed quantum risk.",
     "last_state": [
      {
-      "fact": "NSA weighing curbs on AI cryptography research (Reuters, 6 Dec 2026, two anonymous sources)",
-      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-      "published": "2026-12-06T12:00:00+05:30"
+      "fact": "Q-SAFE report published 9 Dec 2026: 21 recommendations, SETU roadmap, quantum-ready by 2029",
+      "url": "https://www.aninews.in/news/business/rbi-panel-proposes-21-point-roadmap-to-make-financial-sector-quantum-ready-by-202920261209141100/",
+      "published": "2026-12-09T12:00:00+05:30"
      },
      {
-      "fact": "Proposed controls: staff security clearances, limits on AI probing of algorithms, early NSA access to findings",
-      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-      "published": "2026-12-06T12:00:00+05:30"
+      "fact": "Status: consultation draft, not binding; feedback until 22 Dec 2026; coverage not yet defined",
+      "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
+      "published": "2026-12-09T12:00:00+05:30"
      },
      {
-      "fact": "Not known if proposals become formal rules; NSA has shared drafts with AI firms",
-      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-      "published": "2026-12-06T12:00:00+05:30"
+      "fact": "Milestones: 2027 governance and inventories; 2028 high-priority migration; 2029 wider adoption",
+      "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
+      "published": "2026-12-09T12:00:00+05:30"
      },
      {
-      "fact": "Anthropic in holding pattern since Oct 2026 and Google halted Nov 2026 (Reuters' sources); OpenAI paused 30 Nov 2026 (The Information)",
-      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-      "published": "2026-12-06T12:00:00+05:30"
+      "fact": "Survey of 80 entities: 16% assessed quantum impact, 33% have inventory, 14% automated tools",
+      "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
+      "published": "2026-12-09T12:00:00+05:30"
      },
      {
-      "fact": "OpenAI/Anthropic: NIST post-quantum standards unaffected; no immediate public threat (5 Dec 2026)",
-      "url": "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/",
-      "published": "2026-12-06T07:19:48+00:00"
+      "fact": "83% of surveyed entities use RSA; 39% use DES or 3DES",
+      "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
+      "published": "2026-12-09T12:00:00+05:30"
      },
      {
-      "fact": "OpenAI/Anthropic own post-quantum migration moved to first half of 2027",
-      "url": "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/",
-      "published": "2026-12-06T07:19:48+00:00"
+      "fact": "Proposed lab and fund do not exist, no amounts; no customer action mentioned",
+      "url": "https://www.policyedge.in/p/rbi-panel-finds-gaps-in-financial-sectors-quantum-security-readiness-proposes-202729-roadmap",
+      "published": "2026-12-09T12:00:00+05:30"
      }
     ]
    }
@@ -1224,39 +1234,39 @@
    "section": "world",
    "status": "active",
    "opened": "2026-11-25",
-   "last_covered": "2026-12-10",
-   "days": 7,
-   "summary": "Modi tours the Czech Republic, Canada, the US and Belgium, 10–17 Dec 2026. Canada: CEPA talks expected to conclude in Ottawa on 12 Dec; India seeks over $100bn Canadian investment for farm access and weighs duty-free pulse quotas. US: Greer suggested a 17% tariff cap with a deal vs up to 25% (now 10%); Bloomberg says talks could finish within days, but MEA lists only G20 Miami, 14–15 Dec. Brussels plan omits the EU FTA.",
+   "last_covered": "2026-12-11",
+   "days": 8,
+   "summary": "Modi tours the Czech Republic, Canada, the US and Belgium from 10 to 17 Dec 2026. Rubio says no India-US trade deal will be announced at the Miami G20 (14–15 Dec). He says talks are \"very close\" but differences need \"a few more weeks\". Carney skips the 11 Dec Toronto rally after Sikh-group pressure but meets Modi in Ottawa on 12 Dec. The CEPA has an end-2026 target. Agriculture is sensitive. The Brussels plan omits the EU FTA.",
    "last_state": [
     {
-     "fact": "Modi tour: 10–17 Dec 2026, Czech Republic, Canada, US, Belgium",
-     "url": "https://newsonair.gov.in/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-thursday/",
-     "published": "2026-12-07T19:13:00+05:30"
+     "fact": "US-India trade deal: no announcement scheduled at Miami G20 (Rubio)",
+     "url": "https://www.livemint.com/news/india/indiaus-trade-deal-very-close-but-no-g20-announcement-scheduled-rubio-11796882838907.html",
+     "published": "2026-12-10T06:56:33+00:00"
     },
     {
-     "fact": "Canada: Toronto 11 Dec, Ottawa 12 Dec; CEPA talks expected to conclude at Ottawa",
-     "url": "https://www.pm.gc.ca/en/news/statements/2026/03/02/joint-statement-prime-minister-carney-and-prime-minister-modi",
+     "fact": "Rubio: deal 'very close'; differences may take 'a few more weeks'",
+     "url": "https://www.livemint.com/news/india/indiaus-trade-deal-very-close-but-no-g20-announcement-scheduled-rubio-11796882838907.html",
+     "published": "2026-12-10T06:56:33+00:00"
+    },
+    {
+     "fact": "Carney skips 11 Dec Toronto rally; meets Modi in Ottawa on 12 Dec",
+     "url": "https://www.rediff.com/news/report/canadian-pm-to-skip-modis-toronto-rally-amid-criticism/20261210.htm",
+     "published": "2026-12-10T05:08:53+00:00"
+    },
+    {
+     "fact": "Ontario Premier Doug Ford also skips Toronto rally",
+     "url": "https://www.freepressjournal.in/world/mark-carney-to-skip-pm-narendra-modis-toronto-rally-amid-sikh-community-backlash-as-india-and-canada-prepare-for-ottawa-trade-talks",
+     "published": "2026-12-10T03:20:50+00:00"
+    },
+    {
+     "fact": "India-Canada CEPA: target to conclude by end-2026 (set March 2026)",
+     "url": "https://www.businesstoday.in/latest/economy/story/india-canada-launch-cepa-talks-in-new-delhi-target-50-billion-trade-by-2030-518891-2026-03-02",
      "published": "2026-03-02T12:00:00+05:30"
     },
     {
-     "fact": "India seeks over $100bn Canadian investment for farm market access (Patnaik, 9 Dec)",
-     "url": "https://www.livemint.com/news/world/indiacanada-trade-deal-decoded-why-delhi-seeks-100-bn-investment-commitments-in-exchange-for-greater-market-access-11796836469836.html",
-     "published": "2026-12-09T17:39:37+00:00"
-    },
-    {
-     "fact": "US tariff on Indian goods: current 10%; 17% cap with deal, up to 25% without",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/india-flags-positive-signs-from-us-trade-talks-in-new-delhi",
-     "published": "2026-12-03T12:00:00+08:00"
-    },
-    {
-     "fact": "US stop: G20 Miami 14–15 Dec; no separate US bilateral in MEA plan",
-     "url": "https://newsonair.gov.in/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-thursday/",
-     "published": "2026-12-07T19:13:00+05:30"
-    },
-    {
-     "fact": "Brussels 16–17 Dec: MEA plan does not mention India-EU FTA",
-     "url": "https://newsonair.gov.in/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-thursday/",
-     "published": "2026-12-07T19:13:00+05:30"
+     "fact": "Brussels 16–17 Dec: meeting with Costa and von der Leyen; FTA not mentioned",
+     "url": "https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321",
+     "published": "2026-12-07T12:00:00+05:30"
     }
    ],
    "timeline": [
@@ -1301,75 +1311,77 @@
      "text": "New since 7 December: India's envoy has put a price on farm access for Canada: over $100 billion in investment. Pulse quotas are also being considered. Bloomberg says US talks could finish within days. The MEA's plan for",
      "edition": "2026-12-10",
      "item": "s2"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Rubio has ruled out an India-US deal announcement at the Miami G20, though he calls talks \"very close\". Carney and Ontario's Ford will skip Modi's Toronto rally on 11 December. Carney will still meet Modi in Ottawa on 12",
+     "edition": "2026-12-11",
+     "item": "s2"
     }
    ],
    "watch": [
     {
-     "date": "2026-12-11",
-     "what": "Modi in Toronto; addresses the Indian community"
-    },
-    {
      "date": "2026-12-12",
-     "what": "Modi meets Carney in Ottawa; reports expect CEPA talks to conclude"
+     "what": "Modi and Carney meet in Ottawa; the CEPA has an end-2026 target"
     },
     {
      "date": "2026-12-14",
-     "what": "G20 Leaders' Summit in Miami begins (14–15 December), with side meetings"
+     "what": "G20 leaders' summit in Miami begins (14–15 December); Rubio says no India-US deal announcement"
     },
     {
      "date": "2026-12-16",
-     "what": "Brussels (16–17 December): joint meeting with Costa and von der Leyen"
+     "what": "Brussels (16–17 December): joint meeting with Costa and von der Leyen; call on King Philippe"
     }
    ],
    "keywords": [
     "adviser",
+    "announced",
     "announcement",
     "arrangements",
     "baseline",
     "belgium",
     "canadian",
+    "carney",
     "conclude",
     "current",
     "december",
-    "decide",
-    "decides",
-    "economies"
+    "decide"
    ],
    "resolution": null,
    "before_today": {
-    "date": "2026-12-10",
-    "days": 6,
-    "summary": "On 25 Nov 2026 the USTR proposed raising India's US tariff from 10% to up to 25%, or 17% with a deal; comments close 5 Jan 2027, hearings start 25 Jan. On 7 Dec Goyal said the first tranche would be finalised soon. Modi tours the Czech Republic, Canada, the US (reported G20 Miami, 14–15 Dec) and Belgium from 10 to 17 Dec, with a Canada CEPA and the India-EU FTA also in play.",
+    "date": "2026-12-11",
+    "days": 7,
+    "summary": "Modi tours the Czech Republic, Canada, the US and Belgium, 10–17 Dec 2026. Canada: CEPA talks expected to conclude in Ottawa on 12 Dec; India seeks over $100bn Canadian investment for farm access and weighs duty-free pulse quotas. US: Greer suggested a 17% tariff cap with a deal vs up to 25% (now 10%); Bloomberg says talks could finish within days, but MEA lists only G20 Miami, 14–15 Dec. Brussels plan omits the EU FTA.",
     "last_state": [
      {
       "fact": "Modi tour: 10–17 Dec 2026, Czech Republic, Canada, US, Belgium",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzl5Y3hjeFNZcTNTeUNlMUlxM0JQQi03YVl2bDFTblB2VmxieFB4cHZjUVFvZHNKekNyTDhkdHdUQzliaWZpRXlBRDM1VDdXUzFTSHYyN3hIRE9lZUFfVkhwd1F0U2xyUTVTMEM4bll3anVhdHcwNHBRQm1fU1VxcmtEakpsZXNVVzRLdmlkM1Y1MUZKbm9BYzlwZ2Y0TzZyanlJT2Z0aVh5Z3ExSE0tb3ZGSkV6dw?oc=5",
-      "published": "2026-12-07T13:29:28+00:00"
+      "url": "https://newsonair.gov.in/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-thursday/",
+      "published": "2026-12-07T19:13:00+05:30"
      },
      {
-      "fact": "India's proposed US tariff: up to 25%, or 17% with a deal; current 10%",
-      "url": "https://www.tribuneindia.com/news/india/india-us-close-to-sealing-first-tranche-of-trade-pact-goyal/",
-      "published": "2026-11-27T12:00:00+05:30"
+      "fact": "Canada: Toronto 11 Dec, Ottawa 12 Dec; CEPA talks expected to conclude at Ottawa",
+      "url": "https://www.pm.gc.ca/en/news/statements/2026/03/02/joint-statement-prime-minister-carney-and-prime-minister-modi",
+      "published": "2026-03-02T12:00:00+05:30"
      },
      {
-      "fact": "USTR comments close 5 Jan 2027; hearings start 25 Jan 2027",
-      "url": "https://www.tribuneindia.com/news/india/india-us-close-to-sealing-first-tranche-of-trade-pact-goyal/",
-      "published": "2026-11-27T12:00:00+05:30"
+      "fact": "India seeks over $100bn Canadian investment for farm market access (Patnaik, 9 Dec)",
+      "url": "https://www.livemint.com/news/world/indiacanada-trade-deal-decoded-why-delhi-seeks-100-bn-investment-commitments-in-exchange-for-greater-market-access-11796836469836.html",
+      "published": "2026-12-09T17:39:37+00:00"
      },
      {
-      "fact": "7 Dec 2026: Goyal says India and US confident of finalising first tranche soon",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYWtkcjJIVWFBc01iOUJESC1QMjJjZGVEV0wxVTlGY1hoalNqY0VFQmRhblIxWWZKd2psZmJod0FJMEIxeDFuOEdlUHdJVTBGQkhROVd6ejlCS0FZUEtOVjRNOFkyMGRSRGV0Nk14Z0xNTzVPRjRiTnZPdmV5UU9aNVQyVkQwQThfOWE0UVEyMTltTTdoQUJrN2dlUnZrTzJGMkZqSEdadjZfS0ZjRGFQeWRB?oc=5",
-      "published": "2026-12-07T06:02:45+00:00"
+      "fact": "US tariff on Indian goods: current 10%; 17% cap with deal, up to 25% without",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/india-flags-positive-signs-from-us-trade-talks-in-new-delhi",
+      "published": "2026-12-03T12:00:00+08:00"
      },
      {
-      "fact": "India-EU FTA concluded 27 Jan 2026; signing, EP consent, ratification pending",
-      "url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/eu-india-free-trade-agreement-concluded-major-global-trade-milestone-2026-01-29_en",
-      "published": "2026-01-29T12:00:00+05:30"
+      "fact": "US stop: G20 Miami 14–15 Dec; no separate US bilateral in MEA plan",
+      "url": "https://newsonair.gov.in/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-thursday/",
+      "published": "2026-12-07T19:13:00+05:30"
      },
      {
-      "fact": "G20 Leaders' Summit in Miami reported for 14–15 Dec 2026 (unconfirmed)",
-      "url": "https://www.dynamitenews.com/international/pm-modis-december-foreign-tour-to-cover-europe-canada-and-us-g20-summit-on-agenda",
-      "published": "2026-12-03T12:00:00+05:30"
+      "fact": "Brussels 16–17 Dec: MEA plan does not mention India-EU FTA",
+      "url": "https://newsonair.gov.in/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-thursday/",
+      "published": "2026-12-07T19:13:00+05:30"
      }
     ]
    }
@@ -1380,39 +1392,39 @@
    "section": "science",
    "status": "active",
    "opened": "2026-11-26",
-   "last_covered": "2026-12-10",
-   "days": 8,
-   "summary": "Climate-and-health thread. Day 7: Lancet GBD estimated about 30,800 dengue deaths in India in 2023 (official 485). Day 8: WMO on 3 December 2026 called this the strongest El Niño since 1950, forecasting a record 3.6°C December–February anomaly, lasting until at least March 2027. Carbon Majors data show record 2025 fossil emissions (about 35 Gt). The 2026 Arctic Report Card found a record-low March sea-ice peak.",
+   "last_covered": "2026-12-11",
+   "days": 9,
+   "summary": "Climate-and-health thread. Day 7: Lancet GBD estimated about 30,800 dengue deaths in India in 2023. Day 8: WMO called the 2026 El Niño the strongest since 1950, lasting to at least March 2027; record 2025 fossil emissions; record-low Arctic sea-ice peak. Day 9: Copernicus says November 2026 was 2.05°C above 1850–1900, the first month above 2°C; 2026 virtually certain to be second year above 1.5°C; 4,159 species face record heat.",
    "last_state": [
     {
-     "fact": "WMO (3 Dec 2026): strongest El Niño since modern records began in 1950",
-     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
-     "published": "2026-12-03T12:00:00+05:30"
+     "fact": "November 2026: 2.05°C above 1850–1900, first month on record above 2°C",
+     "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
+     "published": "2026-12-10T03:00:29+00:00"
     },
     {
-     "fact": "Forecast Dec 2026–Feb 2027 Pacific anomaly: +3.6°C (Dec 3.7, Jan 3.8, Feb 3.4)",
-     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
-     "published": "2026-12-03T12:00:00+05:30"
+     "fact": "September–November 2026: warmest boreal autumn on record",
+     "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
+     "published": "2026-12-10T03:00:29+00:00"
     },
     {
-     "fact": "El Niño to last until at least March 2027 (near-100%); 80% for March–May",
-     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
-     "published": "2026-12-03T12:00:00+05:30"
+     "fact": "2026 virtually certain to be second year above 1.5°C, after 2024",
+     "url": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november/",
+     "published": "2026-12-10T03:00:00+00:00"
     },
     {
-     "fact": "Carbon Majors: record ~35 Gt CO2 fossil emissions in 2025; coal over 14 Gt",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWQtZDhHc21TVWZPV1E4NHhpaHkyTU91QmdMOE1KbHFmQ2xyeTM5UkZ2dmlFMkVDT3Z3UWNqdjlacXZuWnBpSHR1MTQ5d3NoVG1ndGVfeWZOa1VuT0VtYnpuekhxbjZNRlFzRzk3Mi1Bb081VVVSOGxMaHBEd0s4M1hwMDlnUQ?oc=5",
-     "published": "2026-12-09T17:02:57+00:00"
+     "fact": "2024: about 1.55°C, warmest confirmed year; WMO says likely first calendar year above 1.5°C",
+     "url": "https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level",
+     "published": "2025-01-10T12:00:00+05:30"
     },
     {
-     "fact": "Arctic March sea-ice max lowest in 48-year record, ~21,000 sq km below 2025",
-     "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
-     "published": "2026-12-08T19:00:00+00:00"
+     "fact": "Ecography: 4,159 vertebrate species (17%) exposed to record heat; 1,870 threatened",
+     "url": "https://www.futurity.org/4000-species-heat-el-nino-3356162/",
+     "published": "2026-12-09T18:46:28+00:00"
     },
     {
-     "fact": "WMO Secretary-General: Celeste Saulo",
-     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
-     "published": "2026-12-03T12:00:00+05:30"
+     "fact": "El Niño expected to last until at least March 2027",
+     "url": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november/",
+     "published": "2026-12-10T03:00:00+00:00"
     }
    ],
    "timeline": [
@@ -1463,24 +1475,22 @@
      "text": "New since day 7: WMO's 3 December update calls this the strongest El Niño since 1950, with a record 3.6°C forecast. New data show record 2025 fossil emissions, and the Arctic sea-ice peak hit a record low.",
      "edition": "2026-12-10",
      "item": "s9"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "New since day 8: Copernicus says November 2026 hit 2.05°C above preindustrial, the first month above 2°C. An Ecography study says 4,159 vertebrate species may face record heat this El Niño.",
+     "edition": "2026-12-11",
+     "item": "s3"
     }
    ],
    "watch": [
     {
-     "date": "2027-01-31",
-     "what": "WMO expects El Niño near its peak through December–January"
+     "date": "2027-02-28",
+     "what": "End of the December–February window of peak heat exposure for species"
     },
     {
      "date": "2027-03-31",
-     "what": "Near-100% chance El Niño persists through March"
-    },
-    {
-     "date": "2027-04-30",
-     "what": "90% chance it lasts through February–April"
-    },
-    {
-     "date": "2027-05-31",
-     "what": "80% chance it lasts through March–May"
+     "what": "El Niño expected to last until at least March 2027"
     }
    ],
    "keywords": [
@@ -1488,50 +1498,50 @@
     "atlantic",
     "average",
     "averages",
+    "becomes",
     "boosted",
     "carries",
     "climate",
+    "copernicus",
     "counts",
     "crossed",
-    "december",
-    "directly",
-    "dropped"
+    "decades"
    ],
    "resolution": null,
    "before_today": {
-    "date": "2026-12-10",
-    "days": 7,
-    "summary": "Climate-and-health thread, day 7. A Lancet GBD study, reported in early December 2026, says India carried the largest share of dengue's global burden in 2023. It estimates about 30,800 deaths (official: 485) and 2.71 million symptomatic infections (official: 289,235). India's DALYs were 1.28 million of 3.02 million globally (one source says 1.6 million). No dengue vaccine is available in India. DengiAll is in Phase 3, with rollout possibly in 2027. The WMO expects a very strong El Niño through February 2027. No source puts a number on its dengue impact in India.",
+    "date": "2026-12-11",
+    "days": 8,
+    "summary": "Climate-and-health thread. Day 7: Lancet GBD estimated about 30,800 dengue deaths in India in 2023 (official 485). Day 8: WMO on 3 December 2026 called this the strongest El Niño since 1950, forecasting a record 3.6°C December–February anomaly, lasting until at least March 2027. Carbon Majors data show record 2025 fossil emissions (about 35 Gt). The 2026 Arctic Report Card found a record-low March sea-ice peak.",
     "last_state": [
      {
-      "fact": "Lancet GBD estimate: about 30,800 dengue deaths in India in 2023 (official: 485)",
-      "url": "https://thecsrjournal.in/study-estimates-dengue-caused-approximately-30800-deaths-in-india-in-2023-highlighting-significant-public-health-burden-and-discrepancies-with-official-surveillance-data",
+      "fact": "WMO (3 Dec 2026): strongest El Niño since modern records began in 1950",
+      "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
       "published": "2026-12-03T12:00:00+05:30"
      },
      {
-      "fact": "India dengue 2023: 2.71 million estimated symptomatic infections vs 289,235 officially recorded",
-      "url": "https://khanlist.com/story/dengue-caused-30800-deaths-in-india-in-2023-lancet-study-0c922b8f",
+      "fact": "Forecast Dec 2026–Feb 2027 Pacific anomaly: +3.6°C (Dec 3.7, Jan 3.8, Feb 3.4)",
+      "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
       "published": "2026-12-03T12:00:00+05:30"
      },
      {
-      "fact": "Global dengue 2023: 37.5 million symptomatic infections, 52,700 deaths, 3.02 million DALYs",
-      "url": "https://casrai.org/news/lancet-global-burden-dengue-infections-surge-since-2000-2026",
-      "published": "2026-12-02T12:00:00+05:30"
-     },
-     {
-      "fact": "India dengue DALYs 2023: about 1.28 million (one source says 1.6 million)",
-      "url": "https://currentaffairs.khanglobalstudies.com/india-records-the-worlds-highest-dengue-health-burden-gbd-study-2023/",
+      "fact": "El Niño to last until at least March 2027 (near-100%); 80% for March–May",
+      "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
       "published": "2026-12-03T12:00:00+05:30"
      },
      {
-      "fact": "No dengue vaccine available in India; DengiAll in Phase 3, rollout possibly 2027",
-      "url": "https://www.arabnews.com/node/2634614/world",
-      "published": "2026-02-27T12:00:00+05:30"
+      "fact": "Carbon Majors: record ~35 Gt CO2 fossil emissions in 2025; coal over 14 Gt",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWQtZDhHc21TVWZPV1E4NHhpaHkyTU91QmdMOE1KbHFmQ2xyeTM5UkZ2dmlFMkVDT3Z3UWNqdjlacXZuWnBpSHR1MTQ5d3NoVG1ndGVfeWZOa1VuT0VtYnpuekhxbjZNRlFzRzk3Mi1Bb081VVVSOGxMaHBEd0s4M1hwMDlnUQ?oc=5",
+      "published": "2026-12-09T17:02:57+00:00"
      },
      {
-      "fact": "WMO: El Niño likely very strong, persisting through February 2027",
-      "url": "https://www.businesstoday.in/india/story/wmo-warns-el-nino-could-intensify-through-february-2027-what-it-means-for-india-check-here-553402-2026-09-04",
-      "published": "2026-09-04T12:00:00+05:30"
+      "fact": "Arctic March sea-ice max lowest in 48-year record, ~21,000 sq km below 2025",
+      "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+      "published": "2026-12-08T19:00:00+00:00"
+     },
+     {
+      "fact": "WMO Secretary-General: Celeste Saulo",
+      "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+      "published": "2026-12-03T12:00:00+05:30"
      }
     ]
    }
@@ -1722,39 +1732,39 @@
    "section": "world",
    "status": "active",
    "opened": "2026-11-27",
-   "last_covered": "2026-12-10",
-   "days": 5,
-   "summary": "Opposition leader Gadi Eisenkot is trying to replace caretaker PM Benjamin Netanyahu with a minority government. On 9 December 2026 he signed a coalition deal with UTJ (7 seats), lifting committed seats from 47 to about 54. Ra'am (8) is reported voting yes; the Joint List (11) is expected to abstain. He needs a simple majority in a confidence vote scheduled for 10 December (deadline 14 December). Draft-exemption compromises may cost him supporters. Whether all 7 UTJ members vote yes is unconfirmed.",
+   "last_covered": "2026-12-11",
+   "days": 6,
+   "summary": "After the 27 October 2026 election left no bloc with 61 seats, Gadi Eisenkot built a minority coalition of about 54 seats that includes UTJ. On 10 December 2026 the Knesset approved it 58–50, with 12 abstentions (or 11 plus one absent). Ra'am voted yes; the Joint List abstained. Netanyahu now leads the opposition. Lieberman is defence minister, Lapid foreign minister. Watch the 7 October commission and the draft Basic Law.",
    "last_state": [
     {
-     "fact": "Eisenkot signed a coalition deal with UTJ (7 seats) on 9 December 2026",
-     "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874",
-     "published": "2026-12-09T19:54:00+00:00"
+     "fact": "Prime minister: Gadi Eisenkot, approved 58–50 on 10 December 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "published": "2026-12-10T20:21:38+00:00"
     },
     {
-     "fact": "Confidence vote scheduled for Thursday 10 December 2026; Eisenkot needs a simple majority",
-     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-     "published": "2026-12-09T21:41:34+00:00"
+     "fact": "Abstentions: 12 (Al Jazeera) or 11 plus one absent (AP)",
+     "url": "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html",
+     "published": "2026-12-10T21:00:00+00:00"
     },
     {
-     "fact": "Vote must be held by 14 December 2026; Netanyahu is caretaker PM until then",
-     "url": "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/",
-     "published": "2026-12-08T12:00:00+05:30"
+     "fact": "Coalition holds about 54 seats; 61 is a majority",
+     "url": "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html",
+     "published": "2026-12-10T21:00:00+00:00"
     },
     {
-     "fact": "Committed seats: 47 before the deal, about 54 with UTJ; 61 is a full majority",
-     "url": "https://www.i24news.tv/en/news/israel/politics/artc-explainer-how-can-a-47-seat-coalition-win-in-a-120-seat-knesset",
-     "published": "2026-12-08T12:00:00+05:30"
+     "fact": "Lieberman is defence minister and acting PM; Lapid is foreign minister",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "published": "2026-12-10T20:21:38+00:00"
     },
     {
-     "fact": "Ra'am (8) reported voting yes; Joint List (11) expected to abstain",
-     "url": "https://www.i24news.tv/en/news/israel/politics/artc-explainer-how-can-a-47-seat-coalition-win-in-a-120-seat-knesset",
-     "published": "2026-12-08T12:00:00+05:30"
+     "fact": "Netanyahu leads the opposition",
+     "url": "https://www.yahoo.com/news/world/article/gadi-eisenkot-sworn-in-as-israeli-prime-minister-after-parliamentary-vote-to-replace-netanyahu-204813100.html",
+     "published": "2026-12-10T21:00:00+00:00"
     },
     {
-     "fact": "Reported draft-exemption compromises in the UTJ deal could upset Eisenkot's supporters",
-     "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874",
-     "published": "2026-12-09T19:54:00+00:00"
+     "fact": "Ra'am voted yes but holds no posts; Joint List abstained and is outside government",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
+     "published": "2026-12-10T21:00:00+00:00"
     }
    ],
    "timeline": [
@@ -1787,16 +1797,26 @@
      "text": "On 9 December Eisenkot signed a coalition deal with UTJ, whose 7 seats had been pledged against him without a deal. This lifts his committed seats from 47 to about 54. The confidence vote is scheduled for 10 December.",
      "edition": "2026-12-10",
      "item": "s7"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "On 10 December 2026 the Knesset approved Eisenkot's government 58–50. Netanyahu is out and leads the opposition. Two UTJ members, Meir Porush and Elyakim Stark, voted no despite the deal. The cabinet has been named.",
+     "edition": "2026-12-11",
+     "item": "s1"
     }
    ],
    "watch": [
     {
-     "date": "2026-12-10",
-     "what": "Knesset confidence vote on Eisenkot's government is scheduled"
+     "date": "2026-12-24",
+     "what": "About 14 days after 10 December: promised state commission on 7 October due"
     },
     {
-     "date": "2026-12-14",
-     "what": "Deadline for the confidence vote; Netanyahu remains caretaker until then"
+     "date": "2026-12-31",
+     "what": "End of the month in which a Trump–Eisenkot meeting at Mar-a-Lago was reported possible"
+    },
+    {
+     "date": "2027-03-10",
+     "what": "About 90 days after 10 December: promised military-service Basic Law due"
     }
    ],
    "keywords": [
@@ -1815,427 +1835,41 @@
    ],
    "resolution": null,
    "before_today": {
-    "date": "2026-12-10",
-    "days": 4,
-    "summary": "Israel's 27 October 2026 election left Eisenkot's bloc ahead 48–46, short of 61. On 6 December he told Herzog he had a minority government of 47, relying on Ra'am (8, expected yes) and the Joint List (11, expected abstain). On 7 December Yashar MK Peretz said he intends to vote no; Tropper was expected to resign on 8 December. The confidence vote must be held by 14 December, not before 10 December. UTJ (7) is still undecided.",
+    "date": "2026-12-11",
+    "days": 5,
+    "summary": "Opposition leader Gadi Eisenkot is trying to replace caretaker PM Benjamin Netanyahu with a minority government. On 9 December 2026 he signed a coalition deal with UTJ (7 seats), lifting committed seats from 47 to about 54. Ra'am (8) is reported voting yes; the Joint List (11) is expected to abstain. He needs a simple majority in a confidence vote scheduled for 10 December (deadline 14 December). Draft-exemption compromises may cost him supporters. Whether all 7 UTJ members vote yes is unconfirmed.",
     "last_state": [
      {
-      "fact": "Confidence vote must be held by 14 December 2026; not expected before 10 December",
-      "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
-      "published": "2026-12-07T12:00:00+05:30"
+      "fact": "Eisenkot signed a coalition deal with UTJ (7 seats) on 9 December 2026",
+      "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874",
+      "published": "2026-12-09T19:54:00+00:00"
      },
      {
-      "fact": "Eisenkot's committed MKs: 47; 61 is a full majority",
-      "url": "https://www.theglobeandmail.com/world/article-israel-eisenkot-netanyahu-coalition/",
-      "published": "2026-12-06T19:32:14+00:00"
+      "fact": "Confidence vote scheduled for Thursday 10 December 2026; Eisenkot needs a simple majority",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+      "published": "2026-12-09T21:41:34+00:00"
      },
      {
-      "fact": "Ra'am (8) expected to vote yes; Joint List (11) expected to abstain",
-      "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
-      "published": "2026-12-07T12:00:00+05:30"
+      "fact": "Vote must be held by 14 December 2026; Netanyahu is caretaker PM until then",
+      "url": "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/",
+      "published": "2026-12-08T12:00:00+05:30"
      },
      {
-      "fact": "Yashar MK Elyasaf Peretz said on 7 December he intends to vote against",
-      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-mk-weighing-vote-against-government-as-netanyahu-urges-lawmakers-opposition/",
-      "published": "2026-12-07T12:00:00+05:30"
+      "fact": "Committed seats: 47 before the deal, about 54 with UTJ; 61 is a full majority",
+      "url": "https://www.i24news.tv/en/news/israel/politics/artc-explainer-how-can-a-47-seat-coalition-win-in-a-120-seat-knesset",
+      "published": "2026-12-08T12:00:00+05:30"
      },
      {
-      "fact": "UTJ (7 seats) has not joined; the ultra-Orthodox draft law is the main obstacle",
-      "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
-      "published": "2026-12-07T12:00:00+05:30"
+      "fact": "Ra'am (8) reported voting yes; Joint List (11) expected to abstain",
+      "url": "https://www.i24news.tv/en/news/israel/politics/artc-explainer-how-can-a-47-seat-coalition-win-in-a-120-seat-knesset",
+      "published": "2026-12-08T12:00:00+05:30"
      },
      {
-      "fact": "Netanyahu is caretaker PM until a new government wins a Knesset vote",
-      "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
-      "published": "2026-12-07T12:00:00+05:30"
+      "fact": "Reported draft-exemption compromises in the UTJ deal could upset Eisenkot's supporters",
+      "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874",
+      "published": "2026-12-09T19:54:00+00:00"
      }
     ]
-   }
-  },
-  {
-   "id": "t-trai-makes-telcos-repay",
-   "title": "TRAI makes telcos repay users for long network outages",
-   "section": "affects_you",
-   "status": "active",
-   "opened": "2026-12-02",
-   "last_covered": "2026-12-04",
-   "days": 2,
-   "summary": "On 1 December 2026 TRAI amended its 2024 Quality of Service rules. From 1 January 2027 telcos must compensate for significant outages (rebates for postpaid, validity for prepaid). From 1 April 2027 benchmarks cover 5G congestion (at most 1% of cells over 90% busy-hour use), uplink packet drop (at most 1% of cells above 2%) and 95%-accurate coverage maps. Tariffs must disclose typical speeds. Brokerages expect Jio and Airtel hikes from March–April 2027; none confirmed.",
-   "last_state": [
-    {
-     "fact": "Amendment issued 1 December 2026; most changes take effect 1 January 2027",
-     "url": "https://www.trai.gov.in/sites/default/files/2026-12/Regulation_01122026.pdf",
-     "published": "2026-12-01T12:00:00+05:30"
-    },
-    {
-     "fact": "Coverage-map, 5G congestion and uplink packet-drop benchmarks start 1 April 2027",
-     "url": "https://www.policyedge.in/p/trai-sets-tighter-rules-for-mobile-coverage-call-quality-and-broadband-outages",
-     "published": "2026-12-02T12:00:00+05:30"
-    },
-    {
-     "fact": "5G congestion: at most 1% of 5G cells above 90% busy-hour radio-resource use",
-     "url": "https://www.freepressjournal.in/tech/network-troubles-under-scanner-trai-unveils-stricter-telecom-service-standards-for-2027",
-     "published": "2026-12-02T12:00:00+05:30"
-    },
-    {
-     "fact": "Call silence: at most 1% of cells with uplink packet drop above 2%",
-     "url": "https://www.freepressjournal.in/tech/network-troubles-under-scanner-trai-unveils-stricter-telecom-service-standards-for-2027",
-     "published": "2026-12-02T12:00:00+05:30"
-    },
-    {
-     "fact": "Wireline broadband mean time-to-repair benchmark: 10 hours (an average)",
-     "url": "https://www.policyedge.in/p/trai-sets-tighter-rules-for-mobile-coverage-call-quality-and-broadband-outages",
-     "published": "2026-12-02T12:00:00+05:30"
-    },
-    {
-     "fact": "Wireless significant outage: over 10% of cells in a service area down over four hours",
-     "url": "https://www.freepressjournal.in/tech/network-troubles-under-scanner-trai-unveils-stricter-telecom-service-standards-for-2027",
-     "published": "2026-12-02T12:00:00+05:30"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-02",
-     "text": "After a long, wide outage, postpaid users get part of their rent back and prepaid users get extra validity days. Short signal drops don't count. The rules start on 1 January 2027.",
-     "edition": "2026-12-02",
-     "item": "s3"
-    },
-    {
-     "date": "2026-12-04",
-     "text": "New: from 1 April 2027, caps on crowded 5G cells and muted-call faults, plus 95%-accurate coverage maps; tariffs must show typical speeds; a 10-hour average broadband repair target; brokerages expect tariff hikes from Ma",
-     "edition": "2026-12-04",
-     "item": "s3"
-    }
-   ],
-   "watch": [
-    {
-     "date": "2027-01-01",
-     "what": "Most amended rules, including outage compensation, take effect"
-    },
-    {
-     "date": "2027-03-01",
-     "what": "Window opens for expected Jio and Airtel tariff hikes (March–April, unconfirmed)"
-    },
-    {
-     "date": "2027-04-01",
-     "what": "5G congestion, uplink packet-drop and coverage-map benchmarks start"
-    }
-   ],
-   "keywords": [
-    "broadband",
-    "brokerages",
-    "congestion",
-    "crowded",
-    "january",
-    "network",
-    "outages",
-    "postpaid",
-    "prepaid",
-    "repairs",
-    "upgrades",
-    "validity"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-12-04",
-    "days": 1,
-    "summary": "On 1 December 2026 TRAI told telcos to compensate users for significant network outages from 1 January 2027. Postpaid users get proportional rent rebates for outages over 24 hours; prepaid validity is extended by outage days. Mobile outages qualify at over four hours district-wide or in over 10% of a circle's cells; broadband at over 24 hours. Over 12 hours in a day counts as a full day. Open question: automatic or claimed.",
-    "last_state": [
-     {
-      "fact": "Rules take effect: 1 January 2027",
-      "url": "https://www.deccanchronicle.com/nation/trai-mandates-telecom-companies-to-offer-rebates-compensate-subscribers-for-network-outages-2009774",
-      "published": "2026-12-01T18:55:00+05:30"
-     },
-     {
-      "fact": "Mobile significant outage: district down over 4 hours, or over 10% of circle cells down over 4 continuous hours",
-      "url": "https://www.deccanchronicle.com/nation/trai-mandates-telecom-companies-to-offer-rebates-compensate-subscribers-for-network-outages-2009774",
-      "published": "2026-12-01T18:55:00+05:30"
-     },
-     {
-      "fact": "Wired broadband significant outage: over 24 hours",
-      "url": "https://www.communicationstoday.co.in/telcos-must-compensate-subscribers-for-significant-network-outages-trai/",
-      "published": "2026-12-01T12:00:00+05:30"
-     },
-     {
-      "fact": "Postpaid: proportional rent rebate in next bill, when outage lasts over 24 hours",
-      "url": "https://www.deccanchronicle.com/nation/trai-mandates-telecom-companies-to-offer-rebates-compensate-subscribers-for-network-outages-2009774",
-      "published": "2026-12-01T18:55:00+05:30"
-     },
-     {
-      "fact": "Prepaid: validity extended by number of outage days",
-      "url": "https://www.thehindu.com/business/Industry/telcos-must-offer-rebates-extend-plan-validity-in-case-of-significant-network-outage-trai/article71764792.ece",
-      "published": "2026-12-01T11:34:59+00:00"
-     },
-     {
-      "fact": "Over 12 hours of outage in a calendar day counts as one full day",
-      "url": "https://www.communicationstoday.co.in/telcos-must-compensate-subscribers-for-significant-network-outages-trai/",
-      "published": "2026-12-01T12:00:00+05:30"
-     }
-    ]
-   }
-  },
-  {
-   "id": "t-why-air-india-owners",
-   "title": "Why Air India's owners are putting in up to ₹30,000 crore",
-   "section": "affects_you",
-   "status": "active",
-   "opened": "2026-12-03",
-   "last_covered": "2026-12-03",
-   "days": 1,
-   "summary": "Air India, owned 74.9% by Tata Sons and 25.1% by Singapore Airlines, lost $2.33 billion with Air India Express in the year to March 2026. On 1 December 2026 SIA approved up to ₹8,700 crore for new shares; Air India plans to raise up to ₹30,000 crore. Tata's share (reported 230 billion rupees) and SIA's governance terms are unconfirmed. CEO Campbell Wilson stepped down; Chandrasekaran leaves February 2027.",
-   "last_state": [
-    {
-     "fact": "SIA board approved up to ₹8,700 crore (87 billion rupees) on 1 December 2026",
-     "url": "https://www.asiaone.com/money/singapore-airlines-air-india-capital-injection",
-     "published": "2026-12-02T09:23:50+08:00"
-    },
-    {
-     "fact": "Air India plans to raise up to ₹30,000 crore (about $3.2 billion) in equity",
-     "url": "https://www.asiaone.com/money/singapore-airlines-air-india-capital-injection",
-     "published": "2026-12-02T09:23:50+08:00"
-    },
-    {
-     "fact": "Ownership: Tata Sons 74.9%, Singapore Airlines 25.1%",
-     "url": "https://en.wikipedia.org/wiki/Air_India",
-     "published": "2026-12-01T12:00:00+05:30"
-    },
-    {
-     "fact": "Air India + Air India Express loss, year to March 2026: $2.33 billion",
-     "url": "https://www.outlookbusiness.com/corporate/why-air-india-needs-usd-15-bn-crisis-challenges-turnaround-leadership-transitions-singapore-concerns-explained",
-     "published": "2026-08-01T12:00:00+05:30"
-    },
-    {
-     "fact": "CEO Campbell Wilson stepped down; Tewolde Gebremariam expected successor",
-     "url": "https://www.outlookbusiness.com/corporate/why-air-india-needs-usd-15-bn-crisis-challenges-turnaround-leadership-transitions-singapore-concerns-explained",
-     "published": "2026-08-01T12:00:00+05:30"
-    },
-    {
-     "fact": "Tata Sons chairman N Chandrasekaran leaving in February 2027",
-     "url": "https://www.outlookbusiness.com/corporate/why-air-india-needs-usd-15-bn-crisis-challenges-turnaround-leadership-transitions-singapore-concerns-explained",
-     "published": "2026-08-01T12:00:00+05:30"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-03",
-     "text": "Air India's group losses more than doubled to $2.33 billion in a year. Its two owners now plan to put in up to ₹30,000 crore for a turnaround that may take 5 to 10 years.",
-     "edition": "2026-12-03",
-     "item": "s9"
-    }
-   ],
-   "watch": [
-    {
-     "date": "2027-02-01",
-     "what": "N Chandrasekaran due to leave as Tata Sons chairman during February 2027"
-    }
-   ],
-   "keywords": [
-    "billion",
-    "doubled",
-    "losses",
-    "owners",
-    "putting",
-    "turnaround"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-12-03",
-    "days": 0,
-    "summary": "",
-    "last_state": []
-   }
-  },
-  {
-   "id": "t-russian-strikes-kill-least",
-   "title": "Russian strikes kill at least 24; Rubio warns war could spread",
-   "section": "world",
-   "status": "active",
-   "opened": "2026-12-04",
-   "last_covered": "2026-12-04",
-   "days": 1,
-   "summary": "On 2 December 2026 Russian drones and missiles killed at least 24 and injured about 90 across Ukraine, including 10 in the Kyiv region and 6 at a Kharkiv bus station. The German embassy in Kyiv was damaged. At NATO's Brussels meeting, Rubio warned the stalemate may push the war to spread. Poland asked NATO to consider shooting down missiles over Ukraine; Rutte said there was no consensus.",
-   "last_state": [
-    {
-     "fact": "2 December 2026 toll: at least 24 killed, about 90 injured across Ukraine",
-     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
-     "published": "2026-12-02T16:30:06+00:00"
-    },
-    {
-     "fact": "Kyiv region deaths on 2 December: 10; German embassy damaged",
-     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
-     "published": "2026-12-02T16:30:06+00:00"
-    },
-    {
-     "fact": "Kharkiv bus station strike: 6 killed, 13 wounded",
-     "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
-     "published": "2026-12-03T12:00:00+05:30"
-    },
-    {
-     "fact": "NATO has no consensus on Poland shooting down missiles over Ukraine",
-     "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
-     "published": "2026-12-02T22:02:06+00:00"
-    },
-    {
-     "fact": "US Secretary of State: Marco Rubio",
-     "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
-     "published": "2026-12-02T16:24:19+00:00"
-    },
-    {
-     "fact": "NATO Secretary-General: Mark Rutte",
-     "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
-     "published": "2026-12-02T22:02:06+00:00"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-04",
-     "text": "Yes. Rubio told NATO ministers that with the battlefield stuck, both sides may look for \"other areas of attack\". He said the risk of a wider war has grown sharply.",
-     "edition": "2026-12-04",
-     "item": "s4"
-    }
-   ],
-   "watch": [],
-   "keywords": [
-    "attack",
-    "battlefield",
-    "ministers",
-    "russian",
-    "sharply",
-    "strikes"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-12-04",
-    "days": 0,
-    "summary": "",
-    "last_state": []
-   }
-  },
-  {
-   "id": "t-uae-quits-the-four",
-   "title": "UAE quits the four-nation group trying to end Sudan's war",
-   "section": "world",
-   "status": "active",
-   "opened": "2026-12-04",
-   "last_covered": "2026-12-04",
-   "days": 1,
-   "summary": "On 2 December 2026 the UAE quit the Quad (US, Saudi Arabia, Egypt, UAE), formed June 2025 to end Sudan's army–RSF war. Gargash cited differing priorities; the UAE wants an immediate ceasefire and civilian-led transition. Analyst Boswell links the exit to Lana Nusseibeh's UN Secretary-General bid. The UAE is accused of backing the RSF and denies it. Saudi Arabia will keep working; the UAE is expected to back UN diplomacy. UN, November 2026: 8.6m displaced inside, 4.6m abroad.",
-   "last_state": [
-    {
-     "fact": "UAE withdrew from the Sudan Quad on 2 December 2026",
-     "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
-     "published": "2026-12-03T00:00:00+00:00"
-    },
-    {
-     "fact": "Remaining Quad members: US, Saudi Arabia, Egypt",
-     "url": "https://www.dawn.com/news/2048688/uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter",
-     "published": "2026-12-03T04:14:04+00:00"
-    },
-    {
-     "fact": "Displaced inside Sudan: about 8.6 million (UN, November 2026)",
-     "url": "https://www.dawn.com/news/2048688/uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter",
-     "published": "2026-12-03T04:14:04+00:00"
-    },
-    {
-     "fact": "Fled abroad: over 4.6 million (UN, November 2026)",
-     "url": "https://www.dawn.com/news/2048688/uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter",
-     "published": "2026-12-03T04:14:04+00:00"
-    },
-    {
-     "fact": "Sudan's army–RSF war began on 15 April 2023",
-     "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023–present)",
-     "published": ""
-    },
-    {
-     "fact": "RSF took El Fasher on 26 October 2025",
-     "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023–present)",
-     "published": ""
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-04",
-     "text": "The UAE says the other mediators did not share its priorities. One analyst suspects a UN job bid. Saudi Arabia says it will keep working, while millions of Sudanese remain uprooted.",
-     "edition": "2026-12-04",
-     "item": "s5"
-    }
-   ],
-   "watch": [],
-   "keywords": [
-    "mediators",
-    "millions",
-    "priorities",
-    "sudanese",
-    "suspects",
-    "uprooted"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-12-04",
-    "days": 0,
-    "summary": "",
-    "last_state": []
-   }
-  },
-  {
-   "id": "t-pentagon-says-china-tested",
-   "title": "Pentagon says China tested a weapon in orbit",
-   "section": "world",
-   "status": "active",
-   "opened": "2026-12-04",
-   "last_covered": "2026-12-04",
-   "days": 1,
-   "summary": "On 1 December 2026 Reuters reported, and a Pentagon official confirmed awareness, that China tested a space weapon in orbit several hundred miles up in late October 2026. Design undisclosed. Chinese embassy says it was not aware; Mao Ning reportedly opposes a space arms race (unverified). Trump says the US also tests space weapons. Background: satellite-destroying tests by China 2007, US 2008, India 2019, Russia 2021; US 2022 pledge.",
-   "last_state": [
-    {
-     "fact": "Test timing: late October 2026",
-     "url": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
-     "published": "2026-12-02T06:51:42+05:30"
-    },
-    {
-     "fact": "Altitude: several hundred miles above Earth",
-     "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-     "published": "2026-12-03T06:24:35+05:30"
-    },
-    {
-     "fact": "Weapon design: not disclosed by any source",
-     "url": "https://political.org/2026/12/01/china-tested-a-space-weapon-in-low-earth-orbit-in-late-october-sources-say-alarming-us-officials/",
-     "published": "2026-12-01T12:00:00+05:30"
-    },
-    {
-     "fact": "Chinese embassy in Washington: not aware of the test",
-     "url": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497",
-     "published": "2026-12-02T17:43:00+05:30"
-    },
-    {
-     "fact": "Trump: US is also testing space weapons",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon",
-     "published": "2026-12-02T12:00:00+05:30"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-04",
-     "text": "The Pentagon says China tested a space-based weapon in orbit in late October 2026. It has not said what the weapon is. How dangerous it is depends on its design and its height.",
-     "edition": "2026-12-04",
-     "item": "s6"
-    }
-   ],
-   "watch": [],
-   "keywords": [
-    "dangerous",
-    "depends",
-    "height",
-    "october",
-    "pentagon",
-    "tested"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-12-04",
-    "days": 0,
-    "summary": "",
-    "last_state": []
    }
   },
   {
@@ -2564,39 +2198,39 @@
    "section": "world",
    "status": "active",
    "opened": "2026-12-05",
-   "last_covered": "2026-12-09",
-   "days": 3,
-   "summary": "Saudi-Houthi fighting resumed in 2026. A Houthi drone hit Riyadh's Faisaliah Tower on 6 Dec; the coalition says a Farasan Island power plant was also hit; no injuries reported. Coalition struck Sanaa, Taiz, Dhale and Ibb on 7 Dec; Houthi media claim nine dead. Separately, Marisks reported six tankers attacked off the UAE in about 48 hours (attackers not named). UN: 2,460 dead since August. India on 8 Dec temporarily allowed Chinese ships for Gulf oil and gas.",
+   "last_covered": "2026-12-11",
+   "days": 4,
+   "summary": "Saudi-Houthi fighting resumed after a truce broke down in July 2026. Houthis hit Riyadh's Faisaliah Tower on 6 Dec and Kingdom Centre on 9 Dec (13 wounded, one Indian; third major Riyadh building in under a week). Coalition struck a launch platform on 8 Dec; says it downed two missiles on 9 Dec, with conflicting cruise/ballistic accounts. Saudi seeks air-defence help from Turkey, Pakistan, Egypt, Syria.",
    "last_state": [
     {
-     "fact": "Coalition strikes on 7 Dec 2026 hit Sanaa, Taiz, Dhale, Ibb; Houthi media claim 9 dead (unconfirmed)",
-     "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
-     "published": "2026-12-08T00:00:00+00:00"
+     "fact": "Kingdom Centre hit 9 Dec 2026: 13 wounded (7 Saudis, 6 foreigners incl. 1 Indian)",
+     "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+     "published": "2026-12-09T12:00:00+05:30"
     },
     {
-     "fact": "Farasan Island power plant struck 6 Dec 2026, per coalition; damage not detailed",
-     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-     "published": "2026-12-08T02:59:17+00:00"
+     "fact": "Coalition says two missiles destroyed over Riyadh on 9 Dec; first called cruise, later ballistic",
+     "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+     "published": "2026-12-09T12:00:00+05:30"
     },
     {
-     "fact": "Faisaliah and Farasan attacks on 6 Dec: no injuries reported",
-     "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
-     "published": "2026-12-08T03:04:46+00:00"
+     "fact": "Kingdom Centre is the third major Riyadh building hit in under a week",
+     "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+     "published": "2026-12-09T12:00:00+05:30"
     },
     {
-     "fact": "Tankers attacked off UAE: 6 within about 48 hours, per Marisks; attackers not named in reports",
-     "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
-     "published": "2026-12-08T03:04:46+00:00"
+     "fact": "Saudi struck what it called a Houthi ballistic missile launch platform on 8 Dec 2026",
+     "url": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark",
+     "published": "2026-12-09T23:50:08+00:00"
     },
     {
-     "fact": "UN toll since August: 2,460 dead, over 380,000 displaced",
-     "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
-     "published": "2026-12-08T03:04:46+00:00"
+     "fact": "Saudi seeking air-defence help from Turkey, Pakistan, Egypt, Syria; Pakistan to send troops",
+     "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+     "published": "2026-12-09T12:00:00+05:30"
     },
     {
-     "fact": "India temporarily allowed refiners to use Chinese ships for Gulf oil and gas on 8 Dec 2026",
-     "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
-     "published": "2026-12-08T17:18:49+00:00"
+     "fact": "Alwaleed bin Talal said tower repairs would begin the day after the strike",
+     "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+     "published": "2026-12-09T12:00:00+05:30"
     }
    ],
    "timeline": [
@@ -2617,131 +2251,71 @@
      "text": "New since 6 December: the coalition says Farasan Island's power plant was also hit; coalition strikes on 7 December killed nine, per Houthi media; separately, six tankers were attacked off the UAE; India eased its Chines",
      "edition": "2026-12-09",
      "item": "s3"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "New on 9 December: a Houthi projectile hit Riyadh's Kingdom Centre, wounding 13, including an Indian. The coalition gave conflicting cruise and ballistic missile accounts. Saudi Arabia is seeking air-defence help from fo",
+     "edition": "2026-12-11",
+     "item": "s5"
     }
    ],
-   "watch": [],
+   "watch": [
+    {
+     "date": "2026-12-10",
+     "what": "Repairs to the Kingdom Centre due to begin, per Prince Alwaleed bin Talal"
+    }
+   ],
    "keywords": [
     "against",
     "anonymous",
     "answered",
     "attacked",
+    "building",
     "commander",
     "december",
+    "defences",
     "faisaliah",
     "houthis",
     "markets",
-    "officers",
-    "officials",
-    "reported"
+    "missiles"
    ],
    "resolution": null,
    "before_today": {
-    "date": "2026-12-09",
-    "days": 2,
-    "summary": "Saudi-Houthi war resumed July 2026 inside a wider US-Israel war on Iran that has closed Hormuz. Houthis seized Mocha on 10 September, hit Aramco and sovereign wealth fund headquarters in November, and struck near Faisaliah on 3 December (4 injured). Four Syrian officers died in Saudi Arabia on 3 December; cause disputed. Coalition struck Sanaa on 5 December; a Houthi drone hit Faisaliah Tower on 6 December with no injuries. Houthis threaten Aramco headquarters.",
+    "date": "2026-12-11",
+    "days": 3,
+    "summary": "Saudi-Houthi fighting resumed in 2026. A Houthi drone hit Riyadh's Faisaliah Tower on 6 Dec; the coalition says a Farasan Island power plant was also hit; no injuries reported. Coalition struck Sanaa, Taiz, Dhale and Ibb on 7 Dec; Houthi media claim nine dead. Separately, Marisks reported six tankers attacked off the UAE in about 48 hours (attackers not named). UN: 2,460 dead since August. India on 8 Dec temporarily allowed Chinese ships for Gulf oil and gas.",
     "last_state": [
      {
-      "fact": "Houthi drone hit Faisaliah Tower, Riyadh: 6 Dec 2026",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-      "published": "2026-12-06T20:24:16+00:00"
+      "fact": "Coalition strikes on 7 Dec 2026 hit Sanaa, Taiz, Dhale, Ibb; Houthi media claim 9 dead (unconfirmed)",
+      "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+      "published": "2026-12-08T00:00:00+00:00"
      },
      {
-      "fact": "Faisaliah strike injuries: none, per preliminary coalition assessment",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-      "published": "2026-12-06T20:24:16+00:00"
+      "fact": "Farasan Island power plant struck 6 Dec 2026, per coalition; damage not detailed",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published": "2026-12-08T02:59:17+00:00"
      },
      {
-      "fact": "Faisaliah damage: minor, per Saudi civil defence",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-      "published": "2026-12-06T20:24:16+00:00"
+      "fact": "Faisaliah and Farasan attacks on 6 Dec: no injuries reported",
+      "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+      "published": "2026-12-08T03:04:46+00:00"
      },
      {
-      "fact": "Coalition struck a Sanaa site on 5 Dec; Houthi media say Yemen Oil Company al-Sabah station hit",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-      "published": "2026-12-06T20:24:16+00:00"
+      "fact": "Tankers attacked off UAE: 6 within about 48 hours, per Marisks; attackers not named in reports",
+      "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+      "published": "2026-12-08T03:04:46+00:00"
      },
      {
-      "fact": "Houthis have threatened Aramco's headquarters if Sanaa is attacked",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabias-iconic-al-faisaliah-tower-in-riyadh-struck-by-drone-after-houthi-threat/articleshow/136503791.cms",
-      "published": "2026-12-06T15:36:39+00:00"
+      "fact": "UN toll since August: 2,460 dead, over 380,000 displaced",
+      "url": "https://www.dawn.com/news/2049766/nine-killed-in-coalition-strikes-after-houthis-hit-riyadh-skyscraper",
+      "published": "2026-12-08T03:04:46+00:00"
      },
      {
-      "fact": "GCC Secretary-General AlBudaiwi called the strike terrorism",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-      "published": "2026-12-06T20:24:16+00:00"
+      "fact": "India temporarily allowed refiners to use Chinese ships for Gulf oil and gas on 8 Dec 2026",
+      "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+      "published": "2026-12-08T17:18:49+00:00"
      }
     ]
-   }
-  },
-  {
-   "id": "t-warren-buffett-dies-where",
-   "title": "Warren Buffett dies at 96: where his Berkshire fortune goes",
-   "section": "markets",
-   "status": "active",
-   "opened": "2026-12-05",
-   "last_covered": "2026-12-05",
-   "days": 1,
-   "summary": "Warren Buffett died on 1 December 2026 at 96. His fortune, about $158 billion per CNBC, is almost all Berkshire stock. His three children must unanimously direct it to family foundations by the end of 2034; executors were told not to sell. He cut the Gates Foundation out in 2026. Greg Abel has been CEO since January 2026, Howard Buffett chairman since September 2026. Shares barely moved; Abel faces pressure over a $352–377 billion cash pile.",
-   "last_state": [
-    {
-     "fact": "Warren Buffett died on 1 December 2026, aged 96",
-     "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
-     "published": "2026-12-01T12:00:00+05:30"
-    },
-    {
-     "fact": "Fortune: about $158 billion, almost all Berkshire shares (CNBC)",
-     "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
-     "published": "2026-12-03T12:59:57+00:00"
-    },
-    {
-     "fact": "Berkshire CEO: Greg Abel, since January 2026",
-     "url": "https://www.ksat.com/business/2026/09/18/warren-buffett-steps-down-as-berkshire-hathaway-chairman/",
-     "published": "2026-09-18T12:00:00+05:30"
-    },
-    {
-     "fact": "Berkshire board chairman: Howard Buffett, since September 2026",
-     "url": "https://www.ksat.com/business/2026/09/18/warren-buffett-steps-down-as-berkshire-hathaway-chairman/",
-     "published": "2026-09-18T12:00:00+05:30"
-    },
-    {
-     "fact": "Remaining Berkshire stock to be donated by end of 2034, as decided by his three children",
-     "url": "https://www.kiro7.com/news/business/warren-buffett/A3QGYAQYSYY2LI2NC4YZGYOJSU/?outputType=amp",
-     "published": "2026-12-01T12:00:00+05:30"
-    },
-    {
-     "fact": "After Thanksgiving 2026 gift he held 182,140 Class A and 1,162 Class B shares",
-     "url": "https://foxbusiness.com/lifestyle/warren-buffett-takes-another-step-toward-giving-away-his-entire-fortune",
-     "published": "2026-11-26T12:00:00+05:30"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-05",
-     "text": "Almost all of it is Berkshire stock. His three children will direct it to foundations over about a decade. Greg Abel already runs the company, so management does not change.",
-     "edition": "2026-12-05",
-     "item": "s9"
-    }
-   ],
-   "watch": [
-    {
-     "date": "2034-12-31",
-     "what": "Deadline for Buffett's children to direct his remaining Berkshire stock to charity"
-    }
-   ],
-   "keywords": [
-    "already",
-    "berkshire",
-    "children",
-    "company",
-    "foundations",
-    "management"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-12-05",
-    "days": 0,
-    "summary": "",
-    "last_state": []
    }
   },
   {
@@ -2854,89 +2428,6 @@
       "published": "2025-02-19T12:00:00+05:30"
      }
     ]
-   }
-  },
-  {
-   "id": "t-sebi-changes-how-expiring",
-   "title": "SEBI changes how expiring F&O contracts settle from 7 December",
-   "section": "affects_you",
-   "status": "active",
-   "opened": "2026-12-06",
-   "last_covered": "2026-12-06",
-   "days": 1,
-   "summary": "SEBI's Closing Auction Session began 3 August 2026 and also set F&O expiry prices. After abnormal spikes on 13 August and a 2,000-point Sensex swing on 27 August, the 15 October circular moved expiry settlement to a 3:00–3:30 pm VWAP from 7 December 2026. The auction now runs 3:30–3:40 pm. Order-carry rules start 8 February 2027. Separately: 2 December foreign-products advisory; 3 December disaster-recovery circular with 2027 deadlines.",
-   "last_state": [
-    {
-     "fact": "Expiry settlement from 7 Dec 2026: VWAP of 3:00–3:30 pm",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
-     "published": "2026-12-05T10:04:46+05:30"
-    },
-    {
-     "fact": "Closing auction: 3:30–3:40 pm daily",
-     "url": "https://newsonair.gov.in/sebi-revises-timings-and-operational-framework-of-closing-auction-session/",
-     "published": "2026-10-16T16:17:00+05:30"
-    },
-    {
-     "fact": "Expiring index derivatives stop at 3:30 pm; others trade to 3:45 pm",
-     "url": "https://newsonair.gov.in/sebi-revises-timings-and-operational-framework-of-closing-auction-session/",
-     "published": "2026-10-16T16:17:00+05:30"
-    },
-    {
-     "fact": "Unexecuted and iceberg order rules start 8 Feb 2027",
-     "url": "https://newsonair.gov.in/sebi-revises-timings-and-operational-framework-of-closing-auction-session/",
-     "published": "2026-10-16T16:17:00+05:30"
-    },
-    {
-     "fact": "Disaster-recovery deadlines: 1 Mar 2027 and 1 Jun 2027",
-     "url": "https://www.aninews.in/news/business/sebi-issues-additional-measures-to-strengthen-business-continuity-and-disaster-recovery-for-market-infrastructure-institutions20261203174228/",
-     "published": "2026-12-03T17:42:00+05:30"
-    },
-    {
-     "fact": "SEBI chairman: Tuhin Kanta Pandey",
-     "url": "https://www.kotakneo.com/investing-guide/insights/sebi-expiry-day-closing-auction-vwap-settlement/",
-     "published": "2026-12-05T13:16:27+05:30"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-12-06",
-     "text": "From 7 December, expiring futures and options settle on the average price of real trades between 3:00 and 3:30 pm, not on the closing auction. That makes the expiry price harder to push.",
-     "edition": "2026-12-06",
-     "item": "s6"
-    }
-   ],
-   "watch": [
-    {
-     "date": "2026-12-07",
-     "what": "VWAP expiry settlement and 3:30–3:40 pm closing auction take effect"
-    },
-    {
-     "date": "2027-02-08",
-     "what": "Rules on unexecuted limit and iceberg orders in the auction take effect"
-    },
-    {
-     "date": "2027-03-01",
-     "what": "Disaster-recovery circular Sections B and D deadline"
-    },
-    {
-     "date": "2027-06-01",
-     "what": "Primary-site operational-resilience rules (Section C) deadline"
-    }
-   ],
-   "keywords": [
-    "between",
-    "changes",
-    "closing",
-    "contracts",
-    "december",
-    "expiring"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-12-06",
-    "days": 0,
-    "summary": "",
-    "last_state": []
    }
   },
   {
@@ -3124,39 +2615,39 @@
    "section": "science",
    "status": "active",
    "opened": "2026-12-08",
-   "last_covered": "2026-12-10",
-   "days": 3,
-   "summary": "Nipah cluster in Atmakur and Raikal, Jagtial, Telangana, linked preliminarily to palm toddy. Centre notified outbreak response team on 2 December. 9 December state bulletin: five confirmed deaths (3 Jagtial, 2 Karimnagar), one patient under treatment, 64 tested (6 positive), two suspected Jagtial deaths unconfirmed, 692 monitored. Week-long Jagtial toddy ban. Deccan Herald reported a nurse among Karimnagar deaths; how she was infected is unknown.",
+   "last_covered": "2026-12-11",
+   "days": 4,
+   "summary": "A Nipah cluster in Jagtial, Telangana, preliminarily linked to raw palm toddy, has five confirmed deaths (three Jagtial, two Karimnagar), one patient in treatment and 692 monitored as of the 9 December bulletin; all 30 samples tested that day were negative. Two suspected deaths unconfirmed. Toddy banned for a week from 8 December. Separately, Tamil Nadu's minister projects a January 2027 Qdenga dengue vaccine rollout; no price or priority group announced; NTAGI advice awaited after the Tenkasi pilot.",
    "last_state": [
     {
-     "fact": "Confirmed Nipah deaths in Telangana: 5 (3 Jagtial, 2 Karimnagar), 9 December bulletin",
-     "url": "https://www.thehansindia.com/news/cities/karimnagar/nipah-scare-in-jagtial-and-karimnagar-five-dead-398-in-home-quarantine-294-in-hospital-isolation-1149891",
-     "published": "2026-12-09T22:16:00+05:30"
+     "fact": "Qdenga rollout expected January 2027: Tamil Nadu Health Minister's projection, not a confirmed national date",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVF9xZ0Q3WGRJMU5uZVFzbkJQb2NUdkpTSzFkWjgzR2RhbThIY0NFd1lORnB6Q3RFelg4enpNVXlSd1FDZ2tTQlpaZkNJUTB5dWljd2d1d1ZvYlNQNFVEVFJ4VEM4d2VjcnM1SzhURFhGb0FjQUlUeks1Szd5RlQwR0l4ci1IR2lHQmpSeXI0RHVLNEc0RFZxc0lsLXhoWVBNczFzOEVFTFJRTVloS3oycS1SWHlLbzQ3bXdJU2dWeDlUZlA0SGphaFNfT0JYSURtaGM1dnRNM0E3a19sOVM0ZDVFOV_SAfIBQVVfeXFMUEdkRkw0RnNhRHVIcFRYWWdWUUxJQTdTTVdCWmVGd0pkc0p3X3hlU3RNZ1ViZzdvU0txN2FpM3FQcmhmbE4xTDNLbDd2RFRrRzJFY1FPdUxmQ3ljSGw5TElYdmx3ZGVSLWs4dFFsa2RnLVc3cmhSLVRXNFZsbTZrck8tX3FBc2hWaXB3NS00M0xyeEFiNElZLTJ6aW9kV01LY0NjOGJ3a3pWLVhMMlBZTWd0TV9QTzZOZll1V1Fkdlc0QjJVTGJRNTd3ektLSnpVVHN6XzhWYjhwcktWazdVU2MwQk85Z2NMV0I2Q280SnFmZEE?oc=5",
+     "published": "2026-12-10T07:27:19+05:30"
     },
     {
-     "fact": "One confirmed Nipah patient under treatment, 9 December",
-     "url": "https://www.thehansindia.com/news/cities/karimnagar/nipah-scare-in-jagtial-and-karimnagar-five-dead-398-in-home-quarantine-294-in-hospital-isolation-1149891",
-     "published": "2026-12-09T22:16:00+05:30"
+     "fact": "Qdenga approved in India July 2026 for ages 4–60, two doses three months apart",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2286883",
+     "published": "2026-07-21T12:00:00+05:30"
     },
     {
-     "fact": "Tests: 64 done, 6 positive, 58 negative (9 December)",
-     "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
-     "published": "2026-12-09T18:34:00+05:30"
+     "fact": "Confirmed Nipah deaths in Telangana: 5 (3 Jagtial, 2 Karimnagar), 9 December bulletin; 1 under treatment",
+     "url": "https://scroll.in/latest/1097655/telangana-nipah-death-toll-rises-to-five-karimnagar-dropped-as-khelo-india-venue",
+     "published": "2026-12-10T08:00:00+05:30"
+    },
+    {
+     "fact": "All 30 Nipah samples tested on 9 December were negative; 64 tested in total",
+     "url": "https://scroll.in/latest/1097655/telangana-nipah-death-toll-rises-to-five-karimnagar-dropped-as-khelo-india-venue",
+     "published": "2026-12-10T08:00:00+05:30"
     },
     {
      "fact": "Two further Jagtial deaths suspected, not confirmed as Nipah",
-     "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
-     "published": "2026-12-09T18:34:00+05:30"
+     "url": "https://scroll.in/latest/1097655/telangana-nipah-death-toll-rises-to-five-karimnagar-dropped-as-khelo-india-venue",
+     "published": "2026-12-10T08:00:00+05:30"
     },
     {
-     "fact": "692 monitored: 398 home quarantine, 294 hospital isolation",
-     "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
-     "published": "2026-12-09T18:34:00+05:30"
-    },
-    {
-     "fact": "Week-long ban on toddy collection, transport, sale and drinking across Jagtial",
-     "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
-     "published": "2026-12-09T18:34:00+05:30"
+     "fact": "Karimnagar dropped as Khelo India venue; its judo event (17–20 December) moved to Hyderabad",
+     "url": "https://scroll.in/latest/1097655/telangana-nipah-death-toll-rises-to-five-karimnagar-dropped-as-khelo-india-venue",
+     "published": "2026-12-10T08:00:00+05:30"
     }
    ],
    "timeline": [
@@ -3177,58 +2668,77 @@
      "text": "The 9 December state bulletin confirms five Nipah deaths (three in Jagtial, two in Karimnagar), up from two confirmed. Tests rose to 64, six positive, from 13. People monitored rose to 692 from 43 isolated.",
      "edition": "2026-12-10",
      "item": "s10"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Tamil Nadu's Health Minister projects a January 2027 rollout for Qdenga, India's first dengue vaccine. On Nipah: all 30 samples tested 9 December were negative; the nurse fell ill after treating a Jagtial patient; Karimn",
+     "edition": "2026-12-11",
+     "item": "s7"
     }
    ],
-   "watch": [],
+   "watch": [
+    {
+     "date": "2026-12-11",
+     "what": "Khelo India Youth Games begin; Karimnagar is no longer a venue"
+    },
+    {
+     "date": "2026-12-17",
+     "what": "Karimnagar's judo event (17–20 December) held in Hyderabad instead"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "January 2027: Qdenga rollout expected, per Tamil Nadu's Health Minister (a projection, no exact day)"
+    }
+   ],
    "keywords": [
     "confirmed",
     "conflict",
+    "contained",
     "december",
     "district",
+    "expected",
     "infected",
     "jagtial",
+    "minister",
+    "negative",
     "officials",
-    "outbreaks",
-    "patients",
-    "suspected",
-    "telangana",
-    "treatment"
+    "outbreaks"
    ],
    "resolution": null,
    "before_today": {
-    "date": "2026-12-10",
-    "days": 2,
-    "summary": "Day 2. Nipah cluster in Atmakur and Raikal, Jagtial, Telangana, linked to palm toddy. Advisory 6 December; central team and toddy halt 7 December. On 8 December The Hans India reported district officials count 2 confirmed and 2 suspected deaths, 427 suspected cases, 43 isolated, 13 tests by 7 December. Some outlets say six deaths including Karimnagar. Minister Damodar Raja Narasimha set up six committees and helpline 8500434042.",
+    "date": "2026-12-11",
+    "days": 3,
+    "summary": "Nipah cluster in Atmakur and Raikal, Jagtial, Telangana, linked preliminarily to palm toddy. Centre notified outbreak response team on 2 December. 9 December state bulletin: five confirmed deaths (3 Jagtial, 2 Karimnagar), one patient under treatment, 64 tested (6 positive), two suspected Jagtial deaths unconfirmed, 692 monitored. Week-long Jagtial toddy ban. Deccan Herald reported a nurse among Karimnagar deaths; how she was infected is unknown.",
     "last_state": [
      {
-      "fact": "Jagtial deaths: 2 confirmed Nipah, 2 suspected (district officials via The Hans India, 8 December)",
-      "url": "https://www.thehansindia.com/news/cities/hyderabad/nipah-virus-two-suspected-deaths-raise-toll-to-four-in-telangana-43-in-isolation-centres-1149546",
-      "published": "2026-12-08T12:00:00+05:30"
+      "fact": "Confirmed Nipah deaths in Telangana: 5 (3 Jagtial, 2 Karimnagar), 9 December bulletin",
+      "url": "https://www.thehansindia.com/news/cities/karimnagar/nipah-scare-in-jagtial-and-karimnagar-five-dead-398-in-home-quarantine-294-in-hospital-isolation-1149891",
+      "published": "2026-12-09T22:16:00+05:30"
      },
      {
-      "fact": "Some reports: 6 deaths including 2 suspected in Karimnagar (low confidence)",
-      "url": "https://thesouthfirst.com/telangana/two-more-suspected-nipah-patients-die-in-jagtial-samples-sent-for-testing-after-treatment-in-hyderabad/",
-      "published": "2026-12-08T12:00:00+05:30"
+      "fact": "One confirmed Nipah patient under treatment, 9 December",
+      "url": "https://www.thehansindia.com/news/cities/karimnagar/nipah-scare-in-jagtial-and-karimnagar-five-dead-398-in-home-quarantine-294-in-hospital-isolation-1149891",
+      "published": "2026-12-09T22:16:00+05:30"
      },
      {
-      "fact": "427 suspected cases; 43 people in isolation centres",
-      "url": "https://www.thehansindia.com/news/cities/hyderabad/nipah-virus-two-suspected-deaths-raise-toll-to-four-in-telangana-43-in-isolation-centres-1149546",
-      "published": "2026-12-08T12:00:00+05:30"
+      "fact": "Tests: 64 done, 6 positive, 58 negative (9 December)",
+      "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
+      "published": "2026-12-09T18:34:00+05:30"
      },
      {
-      "fact": "13 tests done through 7 December; NIV mobile BSL-3 lab at Gandhi Hospital, Secunderabad",
-      "url": "https://www.thehansindia.com/news/cities/hyderabad/nipah-virus-two-suspected-deaths-raise-toll-to-four-in-telangana-43-in-isolation-centres-1149546",
-      "published": "2026-12-08T12:00:00+05:30"
+      "fact": "Two further Jagtial deaths suspected, not confirmed as Nipah",
+      "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
+      "published": "2026-12-09T18:34:00+05:30"
      },
      {
-      "fact": "Six state committees and helpline 8500434042 announced by Health Minister Damodar Raja Narasimha",
-      "url": "https://www.thehansindia.com/news/cities/hyderabad/nipah-virus-two-suspected-deaths-raise-toll-to-four-in-telangana-43-in-isolation-centres-1149546",
-      "published": "2026-12-08T12:00:00+05:30"
+      "fact": "692 monitored: 398 home quarantine, 294 hospital isolation",
+      "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
+      "published": "2026-12-09T18:34:00+05:30"
      },
      {
-      "fact": "No dedicated Nipah drug or vaccine; ChAdOx1 NipahB in Phase II since December 2025",
-      "url": "https://en.wikipedia.org/wiki/Nipah_virus",
-      "published": ""
+      "fact": "Week-long ban on toddy collection, transport, sale and drinking across Jagtial",
+      "url": "https://www.downtoearth.org.in/health/telangana-reports-five-nipah-deaths-nearly-700-people-under-surveillance",
+      "published": "2026-12-09T18:34:00+05:30"
      }
     ]
    }
@@ -3741,6 +3251,81 @@
    }
   },
   {
+   "id": "t-airbus-fire-switch",
+   "title": "Faulty fire switch can shut an Airbus engine without warning",
+   "section": "affects_you",
+   "status": "active",
+   "opened": "2026-12-11",
+   "last_covered": "2026-12-11",
+   "days": 1,
+   "summary": "An Airbus engine fire switch can activate by itself and shut an engine, as on Air New Zealand NZ249 on 1 December 2024. Seven unintended activations have been recorded since 2016. 13,651 Airbus jets share the design; how many switches are vulnerable is unknown. TAIC on 25 November 2026 urged mandatory replacement and a redesign. EASA orders cover the A320 family (deadline November 2027) and A350. Airbus aims to certify a new switch by end-2026.",
+   "last_state": [
+    {
+     "fact": "Airbus aircraft with this switch design: 13,651",
+     "url": "https://simpleflying.com/new-zealand-investigators-warn-13000-airbus-jets-risk-engine-shutdown-without-warning/",
+     "published": "2026-12-09T22:32:06+00:00"
+    },
+    {
+     "fact": "Unintended activations recorded: 7 (2016–2026)",
+     "url": "https://simpleflying.com/new-zealand-investigators-warn-13000-airbus-jets-risk-engine-shutdown-without-warning/",
+     "published": "2026-12-09T22:32:06+00:00"
+    },
+    {
+     "fact": "No dual-engine shutdown documented",
+     "url": "https://simpleflying.com/new-zealand-investigators-warn-13000-airbus-jets-risk-engine-shutdown-without-warning/",
+     "published": "2026-12-09T22:32:06+00:00"
+    },
+    {
+     "fact": "TAIC issued two recommendations on 25 November 2026",
+     "url": "https://simpleflying.com/new-zealand-investigators-warn-13000-airbus-jets-risk-engine-shutdown-without-warning/",
+     "published": "2026-12-09T22:32:06+00:00"
+    },
+    {
+     "fact": "EASA A320-family order: AD 2025-0274R1, compliance by November 2027",
+     "url": "https://aerospaceglobalnews.com/news/balpa-engine-shutdown-risk-airbus-fire-switch/",
+     "published": "2026-08-01T12:00:00+05:30"
+    },
+    {
+     "fact": "Louise Cook is TAIC Chief Investigator",
+     "url": "https://simpleflying.com/new-zealand-investigators-warn-13000-airbus-jets-risk-engine-shutdown-without-warning/",
+     "published": "2026-12-09T22:32:06+00:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "text": "Seven unintended switch activations have been recorded since 2016, and none shut both engines. New Zealand investigators want vulnerable switches replaced. Airbus calls a two-engine shutdown extremely improbable.",
+     "edition": "2026-12-11",
+     "item": "s6"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-31",
+     "what": "Airbus target: certify a redesigned fire switch by end-2026"
+    },
+    {
+     "date": "2027-11-01",
+     "what": "November 2027: EASA deadline month for A320-family switch inspection and replacement"
+    }
+   ],
+   "keywords": [
+    "activations",
+    "extremely",
+    "improbable",
+    "investigators",
+    "unintended",
+    "vulnerable"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-11",
+    "days": 0,
+    "summary": "",
+    "last_state": []
+   }
+  },
+  {
    "id": "t-antonelli-won-the-title",
    "title": "Antonelli won the F1 title in Mexico, not Abu Dhabi",
    "section": "f1",
@@ -3807,6 +3392,475 @@
    "resolution": "Season over. McLaren's Norris penalty review on 11 Dec does not change the title.",
    "before_today": {
     "date": "2026-12-08",
+    "days": 0,
+    "summary": "",
+    "last_state": []
+   }
+  },
+  {
+   "id": "t-sebi-changes-how-expiring",
+   "title": "SEBI changes how expiring F&O contracts settle from 7 December",
+   "section": "affects_you",
+   "status": "dormant",
+   "opened": "2026-12-06",
+   "last_covered": "2026-12-06",
+   "days": 1,
+   "summary": "SEBI's Closing Auction Session began 3 August 2026 and also set F&O expiry prices. After abnormal spikes on 13 August and a 2,000-point Sensex swing on 27 August, the 15 October circular moved expiry settlement to a 3:00–3:30 pm VWAP from 7 December 2026. The auction now runs 3:30–3:40 pm. Order-carry rules start 8 February 2027. Separately: 2 December foreign-products advisory; 3 December disaster-recovery circular with 2027 deadlines.",
+   "last_state": [
+    {
+     "fact": "Expiry settlement from 7 Dec 2026: VWAP of 3:00–3:30 pm",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
+     "published": "2026-12-05T10:04:46+05:30"
+    },
+    {
+     "fact": "Closing auction: 3:30–3:40 pm daily",
+     "url": "https://newsonair.gov.in/sebi-revises-timings-and-operational-framework-of-closing-auction-session/",
+     "published": "2026-10-16T16:17:00+05:30"
+    },
+    {
+     "fact": "Expiring index derivatives stop at 3:30 pm; others trade to 3:45 pm",
+     "url": "https://newsonair.gov.in/sebi-revises-timings-and-operational-framework-of-closing-auction-session/",
+     "published": "2026-10-16T16:17:00+05:30"
+    },
+    {
+     "fact": "Unexecuted and iceberg order rules start 8 Feb 2027",
+     "url": "https://newsonair.gov.in/sebi-revises-timings-and-operational-framework-of-closing-auction-session/",
+     "published": "2026-10-16T16:17:00+05:30"
+    },
+    {
+     "fact": "Disaster-recovery deadlines: 1 Mar 2027 and 1 Jun 2027",
+     "url": "https://www.aninews.in/news/business/sebi-issues-additional-measures-to-strengthen-business-continuity-and-disaster-recovery-for-market-infrastructure-institutions20261203174228/",
+     "published": "2026-12-03T17:42:00+05:30"
+    },
+    {
+     "fact": "SEBI chairman: Tuhin Kanta Pandey",
+     "url": "https://www.kotakneo.com/investing-guide/insights/sebi-expiry-day-closing-auction-vwap-settlement/",
+     "published": "2026-12-05T13:16:27+05:30"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-06",
+     "text": "From 7 December, expiring futures and options settle on the average price of real trades between 3:00 and 3:30 pm, not on the closing auction. That makes the expiry price harder to push.",
+     "edition": "2026-12-06",
+     "item": "s6"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-07",
+     "what": "VWAP expiry settlement and 3:30–3:40 pm closing auction take effect"
+    },
+    {
+     "date": "2027-02-08",
+     "what": "Rules on unexecuted limit and iceberg orders in the auction take effect"
+    },
+    {
+     "date": "2027-03-01",
+     "what": "Disaster-recovery circular Sections B and D deadline"
+    },
+    {
+     "date": "2027-06-01",
+     "what": "Primary-site operational-resilience rules (Section C) deadline"
+    }
+   ],
+   "keywords": [
+    "between",
+    "changes",
+    "closing",
+    "contracts",
+    "december",
+    "expiring"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-06",
+    "days": 0,
+    "summary": "",
+    "last_state": []
+   }
+  },
+  {
+   "id": "t-warren-buffett-dies-where",
+   "title": "Warren Buffett dies at 96: where his Berkshire fortune goes",
+   "section": "markets",
+   "status": "dormant",
+   "opened": "2026-12-05",
+   "last_covered": "2026-12-05",
+   "days": 1,
+   "summary": "Warren Buffett died on 1 December 2026 at 96. His fortune, about $158 billion per CNBC, is almost all Berkshire stock. His three children must unanimously direct it to family foundations by the end of 2034; executors were told not to sell. He cut the Gates Foundation out in 2026. Greg Abel has been CEO since January 2026, Howard Buffett chairman since September 2026. Shares barely moved; Abel faces pressure over a $352–377 billion cash pile.",
+   "last_state": [
+    {
+     "fact": "Warren Buffett died on 1 December 2026, aged 96",
+     "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+     "published": "2026-12-01T12:00:00+05:30"
+    },
+    {
+     "fact": "Fortune: about $158 billion, almost all Berkshire shares (CNBC)",
+     "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+     "published": "2026-12-03T12:59:57+00:00"
+    },
+    {
+     "fact": "Berkshire CEO: Greg Abel, since January 2026",
+     "url": "https://www.ksat.com/business/2026/09/18/warren-buffett-steps-down-as-berkshire-hathaway-chairman/",
+     "published": "2026-09-18T12:00:00+05:30"
+    },
+    {
+     "fact": "Berkshire board chairman: Howard Buffett, since September 2026",
+     "url": "https://www.ksat.com/business/2026/09/18/warren-buffett-steps-down-as-berkshire-hathaway-chairman/",
+     "published": "2026-09-18T12:00:00+05:30"
+    },
+    {
+     "fact": "Remaining Berkshire stock to be donated by end of 2034, as decided by his three children",
+     "url": "https://www.kiro7.com/news/business/warren-buffett/A3QGYAQYSYY2LI2NC4YZGYOJSU/?outputType=amp",
+     "published": "2026-12-01T12:00:00+05:30"
+    },
+    {
+     "fact": "After Thanksgiving 2026 gift he held 182,140 Class A and 1,162 Class B shares",
+     "url": "https://foxbusiness.com/lifestyle/warren-buffett-takes-another-step-toward-giving-away-his-entire-fortune",
+     "published": "2026-11-26T12:00:00+05:30"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "text": "Almost all of it is Berkshire stock. His three children will direct it to foundations over about a decade. Greg Abel already runs the company, so management does not change.",
+     "edition": "2026-12-05",
+     "item": "s9"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2034-12-31",
+     "what": "Deadline for Buffett's children to direct his remaining Berkshire stock to charity"
+    }
+   ],
+   "keywords": [
+    "already",
+    "berkshire",
+    "children",
+    "company",
+    "foundations",
+    "management"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-05",
+    "days": 0,
+    "summary": "",
+    "last_state": []
+   }
+  },
+  {
+   "id": "t-trai-makes-telcos-repay",
+   "title": "TRAI makes telcos repay users for long network outages",
+   "section": "affects_you",
+   "status": "dormant",
+   "opened": "2026-12-02",
+   "last_covered": "2026-12-04",
+   "days": 2,
+   "summary": "On 1 December 2026 TRAI amended its 2024 Quality of Service rules. From 1 January 2027 telcos must compensate for significant outages (rebates for postpaid, validity for prepaid). From 1 April 2027 benchmarks cover 5G congestion (at most 1% of cells over 90% busy-hour use), uplink packet drop (at most 1% of cells above 2%) and 95%-accurate coverage maps. Tariffs must disclose typical speeds. Brokerages expect Jio and Airtel hikes from March–April 2027; none confirmed.",
+   "last_state": [
+    {
+     "fact": "Amendment issued 1 December 2026; most changes take effect 1 January 2027",
+     "url": "https://www.trai.gov.in/sites/default/files/2026-12/Regulation_01122026.pdf",
+     "published": "2026-12-01T12:00:00+05:30"
+    },
+    {
+     "fact": "Coverage-map, 5G congestion and uplink packet-drop benchmarks start 1 April 2027",
+     "url": "https://www.policyedge.in/p/trai-sets-tighter-rules-for-mobile-coverage-call-quality-and-broadband-outages",
+     "published": "2026-12-02T12:00:00+05:30"
+    },
+    {
+     "fact": "5G congestion: at most 1% of 5G cells above 90% busy-hour radio-resource use",
+     "url": "https://www.freepressjournal.in/tech/network-troubles-under-scanner-trai-unveils-stricter-telecom-service-standards-for-2027",
+     "published": "2026-12-02T12:00:00+05:30"
+    },
+    {
+     "fact": "Call silence: at most 1% of cells with uplink packet drop above 2%",
+     "url": "https://www.freepressjournal.in/tech/network-troubles-under-scanner-trai-unveils-stricter-telecom-service-standards-for-2027",
+     "published": "2026-12-02T12:00:00+05:30"
+    },
+    {
+     "fact": "Wireline broadband mean time-to-repair benchmark: 10 hours (an average)",
+     "url": "https://www.policyedge.in/p/trai-sets-tighter-rules-for-mobile-coverage-call-quality-and-broadband-outages",
+     "published": "2026-12-02T12:00:00+05:30"
+    },
+    {
+     "fact": "Wireless significant outage: over 10% of cells in a service area down over four hours",
+     "url": "https://www.freepressjournal.in/tech/network-troubles-under-scanner-trai-unveils-stricter-telecom-service-standards-for-2027",
+     "published": "2026-12-02T12:00:00+05:30"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "text": "After a long, wide outage, postpaid users get part of their rent back and prepaid users get extra validity days. Short signal drops don't count. The rules start on 1 January 2027.",
+     "edition": "2026-12-02",
+     "item": "s3"
+    },
+    {
+     "date": "2026-12-04",
+     "text": "New: from 1 April 2027, caps on crowded 5G cells and muted-call faults, plus 95%-accurate coverage maps; tariffs must show typical speeds; a 10-hour average broadband repair target; brokerages expect tariff hikes from Ma",
+     "edition": "2026-12-04",
+     "item": "s3"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-01",
+     "what": "Most amended rules, including outage compensation, take effect"
+    },
+    {
+     "date": "2027-03-01",
+     "what": "Window opens for expected Jio and Airtel tariff hikes (March–April, unconfirmed)"
+    },
+    {
+     "date": "2027-04-01",
+     "what": "5G congestion, uplink packet-drop and coverage-map benchmarks start"
+    }
+   ],
+   "keywords": [
+    "broadband",
+    "brokerages",
+    "congestion",
+    "crowded",
+    "january",
+    "network",
+    "outages",
+    "postpaid",
+    "prepaid",
+    "repairs",
+    "upgrades",
+    "validity"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-04",
+    "days": 1,
+    "summary": "On 1 December 2026 TRAI told telcos to compensate users for significant network outages from 1 January 2027. Postpaid users get proportional rent rebates for outages over 24 hours; prepaid validity is extended by outage days. Mobile outages qualify at over four hours district-wide or in over 10% of a circle's cells; broadband at over 24 hours. Over 12 hours in a day counts as a full day. Open question: automatic or claimed.",
+    "last_state": [
+     {
+      "fact": "Rules take effect: 1 January 2027",
+      "url": "https://www.deccanchronicle.com/nation/trai-mandates-telecom-companies-to-offer-rebates-compensate-subscribers-for-network-outages-2009774",
+      "published": "2026-12-01T18:55:00+05:30"
+     },
+     {
+      "fact": "Mobile significant outage: district down over 4 hours, or over 10% of circle cells down over 4 continuous hours",
+      "url": "https://www.deccanchronicle.com/nation/trai-mandates-telecom-companies-to-offer-rebates-compensate-subscribers-for-network-outages-2009774",
+      "published": "2026-12-01T18:55:00+05:30"
+     },
+     {
+      "fact": "Wired broadband significant outage: over 24 hours",
+      "url": "https://www.communicationstoday.co.in/telcos-must-compensate-subscribers-for-significant-network-outages-trai/",
+      "published": "2026-12-01T12:00:00+05:30"
+     },
+     {
+      "fact": "Postpaid: proportional rent rebate in next bill, when outage lasts over 24 hours",
+      "url": "https://www.deccanchronicle.com/nation/trai-mandates-telecom-companies-to-offer-rebates-compensate-subscribers-for-network-outages-2009774",
+      "published": "2026-12-01T18:55:00+05:30"
+     },
+     {
+      "fact": "Prepaid: validity extended by number of outage days",
+      "url": "https://www.thehindu.com/business/Industry/telcos-must-offer-rebates-extend-plan-validity-in-case-of-significant-network-outage-trai/article71764792.ece",
+      "published": "2026-12-01T11:34:59+00:00"
+     },
+     {
+      "fact": "Over 12 hours of outage in a calendar day counts as one full day",
+      "url": "https://www.communicationstoday.co.in/telcos-must-compensate-subscribers-for-significant-network-outages-trai/",
+      "published": "2026-12-01T12:00:00+05:30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "t-russian-strikes-kill-least",
+   "title": "Russian strikes kill at least 24; Rubio warns war could spread",
+   "section": "world",
+   "status": "dormant",
+   "opened": "2026-12-04",
+   "last_covered": "2026-12-04",
+   "days": 1,
+   "summary": "On 2 December 2026 Russian drones and missiles killed at least 24 and injured about 90 across Ukraine, including 10 in the Kyiv region and 6 at a Kharkiv bus station. The German embassy in Kyiv was damaged. At NATO's Brussels meeting, Rubio warned the stalemate may push the war to spread. Poland asked NATO to consider shooting down missiles over Ukraine; Rutte said there was no consensus.",
+   "last_state": [
+    {
+     "fact": "2 December 2026 toll: at least 24 killed, about 90 injured across Ukraine",
+     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+     "published": "2026-12-02T16:30:06+00:00"
+    },
+    {
+     "fact": "Kyiv region deaths on 2 December: 10; German embassy damaged",
+     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv",
+     "published": "2026-12-02T16:30:06+00:00"
+    },
+    {
+     "fact": "Kharkiv bus station strike: 6 killed, 13 wounded",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+     "published": "2026-12-03T12:00:00+05:30"
+    },
+    {
+     "fact": "NATO has no consensus on Poland shooting down missiles over Ukraine",
+     "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+     "published": "2026-12-02T22:02:06+00:00"
+    },
+    {
+     "fact": "US Secretary of State: Marco Rubio",
+     "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
+     "published": "2026-12-02T16:24:19+00:00"
+    },
+    {
+     "fact": "NATO Secretary-General: Mark Rutte",
+     "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+     "published": "2026-12-02T22:02:06+00:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "Yes. Rubio told NATO ministers that with the battlefield stuck, both sides may look for \"other areas of attack\". He said the risk of a wider war has grown sharply.",
+     "edition": "2026-12-04",
+     "item": "s4"
+    }
+   ],
+   "watch": [],
+   "keywords": [
+    "attack",
+    "battlefield",
+    "ministers",
+    "russian",
+    "sharply",
+    "strikes"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-04",
+    "days": 0,
+    "summary": "",
+    "last_state": []
+   }
+  },
+  {
+   "id": "t-uae-quits-the-four",
+   "title": "UAE quits the four-nation group trying to end Sudan's war",
+   "section": "world",
+   "status": "dormant",
+   "opened": "2026-12-04",
+   "last_covered": "2026-12-04",
+   "days": 1,
+   "summary": "On 2 December 2026 the UAE quit the Quad (US, Saudi Arabia, Egypt, UAE), formed June 2025 to end Sudan's army–RSF war. Gargash cited differing priorities; the UAE wants an immediate ceasefire and civilian-led transition. Analyst Boswell links the exit to Lana Nusseibeh's UN Secretary-General bid. The UAE is accused of backing the RSF and denies it. Saudi Arabia will keep working; the UAE is expected to back UN diplomacy. UN, November 2026: 8.6m displaced inside, 4.6m abroad.",
+   "last_state": [
+    {
+     "fact": "UAE withdrew from the Sudan Quad on 2 December 2026",
+     "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+     "published": "2026-12-03T00:00:00+00:00"
+    },
+    {
+     "fact": "Remaining Quad members: US, Saudi Arabia, Egypt",
+     "url": "https://www.dawn.com/news/2048688/uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter",
+     "published": "2026-12-03T04:14:04+00:00"
+    },
+    {
+     "fact": "Displaced inside Sudan: about 8.6 million (UN, November 2026)",
+     "url": "https://www.dawn.com/news/2048688/uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter",
+     "published": "2026-12-03T04:14:04+00:00"
+    },
+    {
+     "fact": "Fled abroad: over 4.6 million (UN, November 2026)",
+     "url": "https://www.dawn.com/news/2048688/uae-pulls-out-of-sudan-peace-group-as-efforts-to-end-war-falter",
+     "published": "2026-12-03T04:14:04+00:00"
+    },
+    {
+     "fact": "Sudan's army–RSF war began on 15 April 2023",
+     "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023–present)",
+     "published": ""
+    },
+    {
+     "fact": "RSF took El Fasher on 26 October 2025",
+     "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023–present)",
+     "published": ""
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "The UAE says the other mediators did not share its priorities. One analyst suspects a UN job bid. Saudi Arabia says it will keep working, while millions of Sudanese remain uprooted.",
+     "edition": "2026-12-04",
+     "item": "s5"
+    }
+   ],
+   "watch": [],
+   "keywords": [
+    "mediators",
+    "millions",
+    "priorities",
+    "sudanese",
+    "suspects",
+    "uprooted"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-04",
+    "days": 0,
+    "summary": "",
+    "last_state": []
+   }
+  },
+  {
+   "id": "t-pentagon-says-china-tested",
+   "title": "Pentagon says China tested a weapon in orbit",
+   "section": "world",
+   "status": "dormant",
+   "opened": "2026-12-04",
+   "last_covered": "2026-12-04",
+   "days": 1,
+   "summary": "On 1 December 2026 Reuters reported, and a Pentagon official confirmed awareness, that China tested a space weapon in orbit several hundred miles up in late October 2026. Design undisclosed. Chinese embassy says it was not aware; Mao Ning reportedly opposes a space arms race (unverified). Trump says the US also tests space weapons. Background: satellite-destroying tests by China 2007, US 2008, India 2019, Russia 2021; US 2022 pledge.",
+   "last_state": [
+    {
+     "fact": "Test timing: late October 2026",
+     "url": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
+     "published": "2026-12-02T06:51:42+05:30"
+    },
+    {
+     "fact": "Altitude: several hundred miles above Earth",
+     "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+     "published": "2026-12-03T06:24:35+05:30"
+    },
+    {
+     "fact": "Weapon design: not disclosed by any source",
+     "url": "https://political.org/2026/12/01/china-tested-a-space-weapon-in-low-earth-orbit-in-late-october-sources-say-alarming-us-officials/",
+     "published": "2026-12-01T12:00:00+05:30"
+    },
+    {
+     "fact": "Chinese embassy in Washington: not aware of the test",
+     "url": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497",
+     "published": "2026-12-02T17:43:00+05:30"
+    },
+    {
+     "fact": "Trump: US is also testing space weapons",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon",
+     "published": "2026-12-02T12:00:00+05:30"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "text": "The Pentagon says China tested a space-based weapon in orbit in late October 2026. It has not said what the weapon is. How dangerous it is depends on its design and its height.",
+     "edition": "2026-12-04",
+     "item": "s6"
+    }
+   ],
+   "watch": [],
+   "keywords": [
+    "dangerous",
+    "depends",
+    "height",
+    "october",
+    "pentagon",
+    "tested"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-04",
     "days": 0,
     "summary": "",
     "last_state": []
@@ -3884,6 +3938,77 @@
    "resolution": "The election is over and was covered; next step is the 5 January 2027 inauguration.",
    "before_today": {
     "date": "2026-12-04",
+    "days": 0,
+    "summary": "",
+    "last_state": []
+   }
+  },
+  {
+   "id": "t-why-air-india-owners",
+   "title": "Why Air India's owners are putting in up to ₹30,000 crore",
+   "section": "affects_you",
+   "status": "dormant",
+   "opened": "2026-12-03",
+   "last_covered": "2026-12-03",
+   "days": 1,
+   "summary": "Air India, owned 74.9% by Tata Sons and 25.1% by Singapore Airlines, lost $2.33 billion with Air India Express in the year to March 2026. On 1 December 2026 SIA approved up to ₹8,700 crore for new shares; Air India plans to raise up to ₹30,000 crore. Tata's share (reported 230 billion rupees) and SIA's governance terms are unconfirmed. CEO Campbell Wilson stepped down; Chandrasekaran leaves February 2027.",
+   "last_state": [
+    {
+     "fact": "SIA board approved up to ₹8,700 crore (87 billion rupees) on 1 December 2026",
+     "url": "https://www.asiaone.com/money/singapore-airlines-air-india-capital-injection",
+     "published": "2026-12-02T09:23:50+08:00"
+    },
+    {
+     "fact": "Air India plans to raise up to ₹30,000 crore (about $3.2 billion) in equity",
+     "url": "https://www.asiaone.com/money/singapore-airlines-air-india-capital-injection",
+     "published": "2026-12-02T09:23:50+08:00"
+    },
+    {
+     "fact": "Ownership: Tata Sons 74.9%, Singapore Airlines 25.1%",
+     "url": "https://en.wikipedia.org/wiki/Air_India",
+     "published": "2026-12-01T12:00:00+05:30"
+    },
+    {
+     "fact": "Air India + Air India Express loss, year to March 2026: $2.33 billion",
+     "url": "https://www.outlookbusiness.com/corporate/why-air-india-needs-usd-15-bn-crisis-challenges-turnaround-leadership-transitions-singapore-concerns-explained",
+     "published": "2026-08-01T12:00:00+05:30"
+    },
+    {
+     "fact": "CEO Campbell Wilson stepped down; Tewolde Gebremariam expected successor",
+     "url": "https://www.outlookbusiness.com/corporate/why-air-india-needs-usd-15-bn-crisis-challenges-turnaround-leadership-transitions-singapore-concerns-explained",
+     "published": "2026-08-01T12:00:00+05:30"
+    },
+    {
+     "fact": "Tata Sons chairman N Chandrasekaran leaving in February 2027",
+     "url": "https://www.outlookbusiness.com/corporate/why-air-india-needs-usd-15-bn-crisis-challenges-turnaround-leadership-transitions-singapore-concerns-explained",
+     "published": "2026-08-01T12:00:00+05:30"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "text": "Air India's group losses more than doubled to $2.33 billion in a year. Its two owners now plan to put in up to ₹30,000 crore for a turnaround that may take 5 to 10 years.",
+     "edition": "2026-12-03",
+     "item": "s9"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-02-01",
+     "what": "N Chandrasekaran due to leave as Tata Sons chairman during February 2027"
+    }
+   ],
+   "keywords": [
+    "billion",
+    "doubled",
+    "losses",
+    "owners",
+    "putting",
+    "turnaround"
+   ],
+   "resolution": null,
+   "before_today": {
+    "date": "2026-12-03",
     "days": 0,
     "summary": "",
     "last_state": []
@@ -5888,81 +6013,6 @@
    "resolution": null,
    "before_today": {
     "date": "2026-11-27",
-    "days": 0,
-    "summary": "",
-    "last_state": []
-   }
-  },
-  {
-   "id": "t-south-asia-space",
-   "title": "Pakistan's first astronaut flies on China's rocket; India builds its own",
-   "section": "science",
-   "status": "dormant",
-   "opened": "2026-11-26",
-   "last_covered": "2026-11-26",
-   "days": 1,
-   "summary": "On 25 November 2026 Pakistan's Muhammad Zeeshan Ali flew on China's Shenzhou-24 to Tiangong, the first foreigner on a Chinese crewed mission; Pakistan has no launcher or capsule of its own. India builds its own: NVS-03 (30 October 2026) restored NavIC to four satellites. Gaganyaan (₹20,193 crore) awaits its first uncrewed flight; ISRO says 'not delayed', a report says not before February 2027; crewed flight targeted 2027.",
-   "last_state": [
-    {
-     "fact": "Shenzhou-24 crew: Tang Hongbo, Wu Yi, Muhammad Zeeshan Ali (Pakistan)",
-     "url": "https://www.cbsnews.com/news/china-launches-shenzhou-24-spacecraft/",
-     "published": "2026-11-25T01:38:00+00:00"
-    },
-    {
-     "fact": "Ali is the first foreigner on a Chinese crewed mission",
-     "url": "https://www.bbc.co.uk/news/videos/c3702x9ejk5ro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-25T09:37:29+00:00"
-    },
-    {
-     "fact": "NavIC: four operational satellites after NVS-03 (30 October 2026)",
-     "url": "https://www.siasat.com/isros-gslv-places-nvs-03-satellite-in-orbit-modi-congratulates-3567508/",
-     "published": "2026-10-31T07:22:00+00:00"
-    },
-    {
-     "fact": "Gaganyaan budget: ₹20,193 crore",
-     "url": "https://en.wikipedia.org/wiki/Gaganyaan",
-     "published": "2026-11-01T12:00:00+05:30"
-    },
-    {
-     "fact": "First uncrewed Gaganyaan flight: no firm date; crewed flight targeted 2027",
-     "url": "https://openthemagazine.com/india/gaganyaan-mission-isro-chief-says-launch-preparations-are-in-final-phase-amid-delay-reports",
-     "published": "2026-11-24T16:04:00+05:30"
-    },
-    {
-     "fact": "ISRO chairman: V Narayanan",
-     "url": "https://openthemagazine.com/india/gaganyaan-mission-isro-chief-says-launch-preparations-are-in-final-phase-amid-delay-reports",
-     "published": "2026-11-24T16:04:00+05:30"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2026-11-26",
-     "text": "Pakistan rode China's spacecraft; it has no rocket or capsule of its own. India builds its own: its navigation system is back to four satellites, and crewed flight is targeted for 2027.",
-     "edition": "2026-11-26",
-     "item": "s6"
-    }
-   ],
-   "watch": [
-    {
-     "date": "2027-02-01",
-     "what": "Earliest first uncrewed Gaganyaan flight, according to an India Today report of 20 November 2026"
-    },
-    {
-     "date": "2028-01-01",
-     "what": "Around 2028: Pakistan's 35 kg Jinnah-1 rover due to fly on China's Chang'e-8"
-    }
-   ],
-   "keywords": [
-    "astronaut",
-    "navigation",
-    "pakistan",
-    "satellites",
-    "spacecraft",
-    "targeted"
-   ],
-   "resolution": null,
-   "before_today": {
-    "date": "2026-11-26",
     "days": 0,
     "summary": "",
     "last_state": []
