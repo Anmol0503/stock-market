@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T04:33+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-12T03:05+05:30",
+  "end": "2026-12-13T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1119,
+  "items": 1418
+ },
+ "sources": {
+  "ok": 107,
+  "total": 115,
+  "failed": [
+   "Beat: Supreme Court & High Courts: HTTP 429",
+   "CNBC Economy: HTTP 403",
+   "GN — Cricket money/auction/moves: HTTP 429",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-12",
+  "total": 11,
+  "matched": 0,
+  "misses": [
+   "Russian strikes on two buses kill 25 in Zaporizhzhia",
+   "Car bomb in Kyiv kills four including three senior Ukrainian army officers",
+   "Neo-Nazi shooting at Islamic center in Milwaukee kills one, shooter killed",
+   "Somali military helicopter crash near Baidoa kills 13",
+   "Indonesia's Andi Amran Sulaiman elected vice president by MPR",
+   "WFI suspends Vinesh Phogat for six months"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s3: dropped (didn't pass the fact check)",
+  "s3: 1 undated non-official source(s) kept, flagged",
+  "s9: 3 undated non-official source(s) kept, flagged",
+  "sources: 1418 fresh items from 107/115 sources, 17 Wikipedia events, 1 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 11,
+    "sites": 5,
+    "primary": 0,
+    "searches": 1,
+    "fetches": 3
+   },
+   "problems": [
+    "lesson.apply: The figure 'roughly 272' (815 ÷ 3) isn't in any claim. It also assumes a one-third split of 815 that the claims don't state. The sum is correct, b",
+    "reel[16]: The line 'If states get 815 seats, one-third is roughly two hundred and seventy-two' repeats the unsupported 272 figure. It also implies the final law",
+    "lesson.apply: numbers not found in the claims: 272"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 12,
+    "primary": 2,
+    "searches": 5,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "demote",
+   "research": {
+    "claims": 22,
+    "sites": 10,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 8
+   },
+   "problems": [
+    "why_chain[3] and reel[10]: The text says officials expect no major announcements because chips and overcapacity are unresolved. The claims give no such reason. ",
+    "analogy.breaks: The text says the truce 'depends only on each leader's word, and either side can change the terms at any time'. The claims don't say how the tru",
+    "numbers[1].meaning: The text says 'India's rate from February 2026 is 18%' as if it holds now. The story's own unknowns say the Supreme Court ruling changed Ind"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 10,
+    "primary": 1,
+    "searches": 7,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 6,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 5
+   },
+   "problems": [
+    "history: The text says the war in Ukraine 'made Serbia's arms makers more important'. No claim says this. The claims only report arms and ammunition exports rea",
+    "players[1]: The text calls Vucic 'Serbian leader'. The claims give him no title. They say only that he conceded the election and called the blast 'very suspicio",
+    "history: The text says Serbia and Russia 'agreed a joint working group'. The claim says they agreed to jointly investigate the allegations. 'Working group' is n"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 11,
+    "primary": 2,
+    "searches": 6,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 8,
+    "primary": 2,
+    "searches": 3,
+    "fetches": 3
+   },
+   "problems": [
+    "reel[12]: The reel says positives \"stayed at six throughout\" from 9 to 11 December. No claim gives the positive count on 9 December. The Hindu also reports a se"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 8,
+    "primary": 10,
+    "searches": 7,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 5,
+    "primary": 0,
+    "searches": 1,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 7,
+    "primary": 1,
+    "searches": 1,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "r1",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 3,
+    "primary": 0,
+    "searches": 8,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.5,
+  "triage": 26.3,
+  "merge": 3.5,
+  "scout": 20.8,
+  "editor": 98.8,
+  "stories+sections": 1498.6
+ },
+ "usage": {
+  "calls": 83,
+  "failures": 0,
+  "cost_usd": 20.701,
+  "seconds": 6350.8,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0193,
+    "seconds": 5.5,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.6852,
+    "seconds": 177.6,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0462,
+    "seconds": 3.4,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.2351,
+    "seconds": 20.8,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4442,
+    "seconds": 98.8,
+    "failures": 0
+   },
+   "research": {
+    "calls": 18,
+    "cost_usd": 3.2502,
+    "seconds": 1106.8,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 11,
+    "cost_usd": 7.7017,
+    "seconds": 2829.8,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 20,
+    "cost_usd": 1.5801,
+    "seconds": 265.4,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 13,
+    "cost_usd": 3.0709,
+    "seconds": 1001.7,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 9,
+    "cost_usd": 3.6678,
+    "seconds": 840.6,
+    "failures": 0
+   }
+  }
+ }
+}
