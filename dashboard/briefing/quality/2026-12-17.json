@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T04:24+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-16T03:05+05:30",
+  "end": "2026-12-17T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1243,
+  "items": 1663
+ },
+ "sources": {
+  "ok": 106,
+  "total": 115,
+  "failed": [
+   "Beat: Defence & security: HTTP 429",
+   "Beat: US–India: HTTP 429",
+   "CNBC Economy: HTTP 403",
+   "GN — AI: HTTP 429",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-16",
+  "total": 14,
+  "matched": 2,
+  "misses": [
+   "Russian ballistic missile strikes Kyiv, killing seven and wounding 20",
+   "Sudan military drone strikes hit RSF training camp near Nyala, killing at least 160",
+   "Ningxia and Gansu, China earthquake toll rises to 62 killed"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s3: 2 undated non-official source(s) kept, flagged",
+  "sources: 1663 fresh items from 106/115 sources, 26 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 7,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 8
+   },
+   "problems": [
+    "lesson.example: The arithmetic ignores the 1% methane (100 m³) already in the tunnel when the fan stops. Only 400 m³ more is needed to reach 5%, so the time is ",
+    "lesson.practice: The answer of 25 minutes (and the 'halves from 50' remark) ignores the 1% already present, which is 100 m³. It should be 400 ÷ 20 = 20 minutes,",
+    "lesson.apply: It says the gas is 'why' 10 of the 18 dead are still underground. The claims only say recovery efforts continue. They don't give gas as the reason",
+    "next.unknowns: 'Reports range from about 40 to 58' – no claim gives 58. The earlier state's figure was 57, and the claims give only about 40."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 10,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 5
+   },
+   "problems": [
+    "numbers[3]: The claim says Goyal cites about $50bn of existing Boeing orders. Claim k15 doesn't mention Boeing or $50bn, so nothing supports it.",
+    "reel[11]: The reel repeats the unsupported line that Goyal cites about $50bn of existing Boeing orders. The claims don't support it."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 24,
+    "sites": 18,
+    "primary": 0,
+    "searches": 10,
+    "fetches": 13
+   },
+   "problems": [
+    "numbers[1] and reel (850,000+ big_number): The story calls the 850,000-chip figure a 'less-certain report' / 'one less-certain report'. Claim k14 doesn't say th"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 12,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 10
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 13,
+    "primary": 1,
+    "searches": 6,
+    "fetches": 5
+   },
+   "problems": [
+    "history.text: The sentence \"Borrowing changed the risk. If the AI payoff came late, lenders would lose out as well as shareholders.\" is not in any claim. k16 on"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 8,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 4
+   },
+   "problems": [
+    "thread_summary: It says the US-Israel war on Iran has squeezed the Strait of Hormuz. No claim supports this. The claims only say Iran claimed four tankers explo"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 3,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 12,
+    "primary": 3,
+    "searches": 8,
+    "fetches": 9
+   },
+   "problems": [
+    "history.timeline[1] and reel[5] timeline: The timeline gives 'Sep 2025' as the month SB 53 was signed. Claim k18 only says it was signed in 2025. The claim is a"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 7,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 7,
+    "primary": 4,
+    "searches": 4,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.8,
+  "triage": 27.3,
+  "merge": 3.5,
+  "scout": 29.9,
+  "editor": 103.1,
+  "stories+sections": 907.2
+ },
+ "usage": {
+  "calls": 86,
+  "failures": 0,
+  "cost_usd": 22.107,
+  "seconds": 6375.5,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0227,
+    "seconds": 6.5,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7081,
+    "seconds": 178.6,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0468,
+    "seconds": 3.5,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.1998,
+    "seconds": 29.9,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4646,
+    "seconds": 103.1,
+    "failures": 0
+   },
+   "research": {
+    "calls": 17,
+    "cost_usd": 3.3929,
+    "seconds": 1148.5,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.6216,
+    "seconds": 2574.0,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 23,
+    "cost_usd": 1.8533,
+    "seconds": 310.4,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 13,
+    "cost_usd": 5.1683,
+    "seconds": 1145.2,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 11,
+    "cost_usd": 2.6288,
+    "seconds": 876.2,
+    "failures": 0
+   }
+  }
+ }
+}
