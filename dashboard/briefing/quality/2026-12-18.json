@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T04:21+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-17T03:05+05:30",
+  "end": "2026-12-18T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1241,
+  "items": 1646
+ },
+ "sources": {
+  "ok": 104,
+  "total": 115,
+  "failed": [
+   "Beat: AI companies: HTTP 429",
+   "Beat: Defence & security: HTTP 429",
+   "Beat: Oil & commodities: HTTP 429",
+   "Beat: Wars & ceasefires: HTTP 429",
+   "CNBC Economy: HTTP 403",
+   "GN — Cricket lives/retire/comeback: HTTP 429",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-17",
+  "total": 15,
+  "matched": 3,
+  "misses": [
+   "IRGC Navy says four tankers hit naval mines and exploded in Strait of Hormuz",
+   "Four Nepalese UN peacekeepers killed by Israeli artillery shell near Mount Hermon",
+   "BLF militants attack security forces and vehicles near Pasni on Makran Coastal Highway, at least 11 killed",
+   "Dominica election: Roosevelt Skerrit wins seventh term as PM"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "sources: 1646 fresh items from 104/115 sources, 26 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 11,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 9
+   },
+   "problems": [
+    "headline: The headline says four tankers burn in Hormuz as plain fact. The claims only say the IRGC said so, and the story's own unknowns call this unverified. "
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 8,
+    "primary": 2,
+    "searches": 4,
+    "fetches": 9
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 12,
+    "primary": 5,
+    "searches": 9,
+    "fetches": 11
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 11,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 7
+   },
+   "problems": [
+    "reel[2]: The line opens with \"The same day\" and then says Reuters reported the Nvidia halt. The claims and the story's own what_happened text date the Nvidia re"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 9,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 8
+   },
+   "problems": [
+    "views[2]: The quote 'for a mistrial' is not in any claim. Claim k2 says only that Cayetano abstained. The quote is unsupported and cannot be attributed to him.",
+    "players[4]: Cayetano's abstention is described as a vote 'for a mistrial'. No claim supports that quote.",
+    "reel[17]: The reel says Cayetano called his abstention 'a vote for a mistrial'. No claim supports this."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 9,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 9
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 9,
+    "primary": 3,
+    "searches": 3,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 6,
+    "primary": 3,
+    "searches": 5,
+    "fetches": 4
+   },
+   "problems": [
+    "history: The line \"One Dealroom piece puts the figure at about $29.5 billion\" has no support in the claims. No claim gives a $29.5 billion figure or says Dealro"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 7,
+    "primary": 1,
+    "searches": 4,
+    "fetches": 4
+   },
+   "problems": [
+    "dates: Relative date \"Today\" in history text. Use an absolute date.",
+    "reel[5]: Relative date \"Today\" in the narration. Use an absolute date.",
+    "players[0]: The name \"Lauri Myllyvirta\" is not in any claim. The claims don't name a CREA analyst.",
+    "reel[11]: The reel names CREA analyst \"Lauri Myllyvirta\", but no claim supports the name."
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.9,
+  "triage": 27.2,
+  "merge": 3.3,
+  "scout": 28.3,
+  "editor": 90.5,
+  "stories+sections": 796.5
+ },
+ "usage": {
+  "calls": 78,
+  "failures": 0,
+  "cost_usd": 20.016,
+  "seconds": 6130.1,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0228,
+    "seconds": 6.1,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7134,
+    "seconds": 179.7,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0464,
+    "seconds": 3.3,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.2423,
+    "seconds": 28.3,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4273,
+    "seconds": 90.5,
+    "failures": 0
+   },
+   "research": {
+    "calls": 16,
+    "cost_usd": 3.0492,
+    "seconds": 1097.5,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.3362,
+    "seconds": 2695.2,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 19,
+    "cost_usd": 1.5742,
+    "seconds": 262.9,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 9,
+    "cost_usd": 3.7391,
+    "seconds": 832.7,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 12,
+    "cost_usd": 2.8642,
+    "seconds": 934.1,
+    "failures": 0
+   }
+  }
+ }
+}
