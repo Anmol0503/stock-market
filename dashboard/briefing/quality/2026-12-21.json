@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T04:23+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-20T03:05+05:30",
+  "end": "2026-12-21T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1073,
+  "items": 1428
+ },
+ "sources": {
+  "ok": 108,
+  "total": 115,
+  "failed": [
+   "Beat: Central banks: HTTP 429",
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-20",
+  "total": 11,
+  "matched": 1,
+  "misses": [
+   "Israeli attacks kill eight Palestinians in Gaza, including three in a strike on a police station in Khan Younis",
+   "Houthis attack three power stations in Jazan Province, Saudi Arabia",
+   "Saudi airstrikes in Sanaa kill seven and wound 20",
+   "Ukrainian drones attack Rostvertol helicopter plant in Rostov-on-Don",
+   "Seven killed, 62 injured in Awami League supporters' clashes with security forces in Gopalganj and Madaripur, Bangladesh",
+   "Netanyahu supporters clash with police in Tel Aviv, 43 officers injured, protesting new government",
+   "France arrests 662 and authorizes tear gas amid cost-of-living protests and riots with about 73,000 protesters"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "sources: 1428 fresh items from 108/115 sources, 19 Wikipedia events, 2 market quotes",
+  "s10: reel stays in English (scene 3: numbers not in the English script or the story: 285)"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 8,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 7
+   },
+   "problems": [
+    "what_happened / why_chain[2] / players / numbers / reel (platoons): The claims say 132 platoons in total: 129 deployed and 3 on standby. The story says BGB 'dep",
+    "reel[11] (players): 'Deployed across the south' is not supported. The claims list deployments in Gazipur, Savar/Ashulia and Narayanganj, which are not southern "
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 7,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 4
+   },
+   "problems": [
+    "dek / takeaways[1] / reel[last]: The story says the front 'reached Saudi power stations' on 19 December. The previous state says a Houthi projectile hit the Jaz",
+    "reel[9] (players): The reel says the coalition 'says it acted against three vessels at sea'. The claim says only that it took action against three vessels it ac"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 24,
+    "sites": 10,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 14
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 5,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 9,
+    "primary": 3,
+    "searches": 6,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 7,
+    "primary": 0,
+    "searches": 8,
+    "fetches": 8
+   },
+   "problems": [
+    "players[3] and reel[12]: The claim says operatives linked to the Shahzad Bhatti network planned subversive activity. The explainer says the network itself is be",
+    "dek: The dek says flatly 'Pakistan says he was an unarmed farmer'. The claim says this is reportedly from an unverified aggregator summary, so add 'reportedly'."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 9,
+    "primary": 3,
+    "searches": 4,
+    "fetches": 5
+   },
+   "problems": [
+    "thread_summary: It says the Winter Session \"began on 21 December\" with three GST bills. Today is 20 December 2026, and the claims only say the bills are \"set to"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 5,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 5
+   },
+   "problems": [
+    "history.timeline[0]: The timeline says pig culling 'ended it'. The claim only says culling in 1999 'helped end' the outbreak. The body text uses the correct wor"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 14,
+    "primary": 2,
+    "searches": 9,
+    "fetches": 10
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 25,
+    "sites": 6,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 8
+   },
+   "problems": [
+    "facts:numbers: numbers not found in the claims: 2021"
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.2,
+  "triage": 26.1,
+  "merge": 3.8,
+  "scout": 20.7,
+  "editor": 102.8,
+  "stories+sections": 887.1
+ },
+ "usage": {
+  "calls": 89,
+  "failures": 0,
+  "cost_usd": 23.367,
+  "seconds": 6875.7,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0212,
+    "seconds": 6.2,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.6756,
+    "seconds": 174.2,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0465,
+    "seconds": 3.8,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.1721,
+    "seconds": 20.7,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4535,
+    "seconds": 102.8,
+    "failures": 0
+   },
+   "research": {
+    "calls": 19,
+    "cost_usd": 3.7862,
+    "seconds": 1297.3,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 8.1989,
+    "seconds": 2693.3,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 21,
+    "cost_usd": 1.7177,
+    "seconds": 289.8,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 11,
+    "cost_usd": 4.6638,
+    "seconds": 1078.1,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 16,
+    "cost_usd": 3.6314,
+    "seconds": 1209.6,
+    "failures": 0
+   }
+  }
+ }
+}
