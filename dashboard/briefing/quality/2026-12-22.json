@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T04:24+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-21T03:05+05:30",
+  "end": "2026-12-22T04:05+05:30"
+ },
+ "counts": {
+  "stories": 9,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1196,
+  "items": 1516
+ },
+ "sources": {
+  "ok": 101,
+  "total": 115,
+  "failed": [
+   "Beat: Climate: HTTP 429",
+   "Beat: Exams & jobs: HTTP 429",
+   "Beat: Health in India: HTTP 429",
+   "Beat: IMD weather & air: HTTP 429",
+   "CNBC Economy: HTTP 403",
+   "GN — AI: HTTP 429",
+   "GN — India prices & alerts: HTTP 429",
+   "Google News — F1: HTTP 429",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "ThePrint: ReadTimeout: HTTPSConnectionPool(host='theprint.in', port=443): Read timed out. (read timeout=15)"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-21",
+  "total": 13,
+  "matched": 3,
+  "misses": [
+   "Five Palestinians killed in Israeli shelling in Gaza, violating the October 2025 ceasefire",
+   "Car bombing in Safadasht, Tehran province kills two, reportedly researchers tied to nuclear program",
+   "Nine killed in warehouse fire in Surat, Gujarat"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s2: 1 undated non-official source(s) kept, flagged",
+  "s4: reel script failed checks, no video (relative date in narration)",
+  "s6: 1 undated non-official source(s) kept, flagged",
+  "s10: no source published inside the news window",
+  "s10: dropped (didn't pass the fact check)",
+  "sources: 1516 fresh items from 101/115 sources, 20 Wikipedia events, 2 market quotes",
+  "s4: reel stays in English (scene 8: `say` has a relative date; use the absolute date)",
+  "s1: reel stays in English (scene 12: `say` has a relative date; use the absolute date)"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 7
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 7,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 7,
+    "primary": 1,
+    "searches": 6,
+    "fetches": 6
+   },
+   "problems": [
+    "dates: relative date 'Today': use an absolute date",
+    "lesson: relative date 'Today': use an absolute date",
+    "reel[2]: relative date in narration",
+    "reel[8]: relative date in narration"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 10,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 8
+   },
+   "problems": [
+    "history: The text says Parliament passed the 107th Amendment 'in early December'. The claims give only the assent date (12 December), not the date of passage.",
+    "reel[7]: Automatic check found a relative date in the narration. Also, 'a Corporate Laws Bill ... is also due for passage' goes beyond the blocks, which only sa",
+    "reel[17]: Scene narration is over 60 words.",
+    "lesson.steps[4]: 'Privatisation ... means the government's stake falling below half' is stated as a definition. The claims don't support it, and the SBI Act set"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 15,
+    "primary": 1,
+    "searches": 8,
+    "fetches": 9
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 14,
+    "primary": 1,
+    "searches": 8,
+    "fetches": 5
+   },
+   "problems": [
+    "history: The text says 'Digital fraud kept growing' and then gives UPI fraud of ₹1,087 crore in FY24 and ₹981 crore in FY25. That is a fall, so the figures cont",
+    "reel[5]: The line says 'Digital fraud kept growing' and then gives UPI figures that fell from ₹1,087 crore to ₹981 crore. The claims don't support the 'kept gro"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 10,
+    "primary": 5,
+    "searches": 9,
+    "fetches": 8
+   },
+   "problems": [
+    "history: The history jumps from a 6.5% repo rate in April 2023 to a hike 'to 5.50%' in October 2026. The reel's line chart also plots 6.5% in Feb 2023 and then ",
+    "next.unknowns[1]: The text says 'analysts are split between February and April'. The claims show only Icra expecting February or April, and Emkay saying timing ",
+    "next.unknowns[0]: The text says 'the RBI has not officially confirmed' the talks. No claim says this.",
+    "reel[10]: The reel says Icra and Emkay 'are forecasting the next move'. Emkay only says timing depends on data and makes no forecast."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 7,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 3
+   },
+   "problems": [
+    "reel[7]: The timeline line says 'Jul 2025: White House reverses; H20 sales resume'. The claims only say Nvidia said it would seek to resume H20 sales. They don'",
+    "players[2] / history: McCaul is called a 'Republican congressman', but no claim gives his party. The claims only call him 'Rep.'.",
+    "history / reel[6]: The Sacks opposition is placed in the January 2026 narrative. The claim (Manufacturing Dive, July 2026) gives no date for when he opposed the"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 23,
+    "sites": 15,
+    "primary": 1,
+    "searches": 11,
+    "fetches": 10
+   },
+   "problems": [
+    "reel[20]: The reel says 'What does it mean for you in India?'. The claims never mention India, and the written for_you block doesn't either. This adds a framing",
+    "lesson.apply: The apply text says 'EIM1 fits the pattern in our model'. The reel repeats this ('EIM1 fits this pattern'). The reports name no cause, and the cla"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 4,
+    "primary": 4,
+    "searches": 3,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.4,
+  "triage": 28.7,
+  "merge": 4.1,
+  "scout": 24.8,
+  "editor": 109.7,
+  "stories+sections": 900.5
+ },
+ "usage": {
+  "calls": 85,
+  "failures": 0,
+  "cost_usd": 22.117,
+  "seconds": 6484.6,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0258,
+    "seconds": 9.3,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.6892,
+    "seconds": 176.7,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0468,
+    "seconds": 4.1,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.3244,
+    "seconds": 24.8,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4766,
+    "seconds": 109.7,
+    "failures": 0
+   },
+   "research": {
+    "calls": 19,
+    "cost_usd": 4.011,
+    "seconds": 1198.7,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.2606,
+    "seconds": 2598.1,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 20,
+    "cost_usd": 1.6867,
+    "seconds": 300.1,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 10,
+    "cost_usd": 4.2595,
+    "seconds": 976.5,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 14,
+    "cost_usd": 3.3367,
+    "seconds": 1086.7,
+    "failures": 0
+   }
+  }
+ }
+}
