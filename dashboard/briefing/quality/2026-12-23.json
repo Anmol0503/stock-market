@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T04:34+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-22T03:05+05:30",
+  "end": "2026-12-23T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1266,
+  "items": 1661
+ },
+ "sources": {
+  "ok": 108,
+  "total": 115,
+  "failed": [
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "Wikipedia 2026-12-22: HTTP 429"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-22",
+  "total": 19,
+  "matched": 1,
+  "misses": [
+   "US drone strike kills four incl. three Iranians on Highway 6 in Iraq",
+   "FRN rebels renew advance toward Uvira, DR Congo",
+   "MSF condemns drone attack on market in Nyala, Sudan killing 43+",
+   "Gold mine collapse kills 43 in Kassala, Sudan",
+   "Landslides kill 20 in Kinshasa, DR Congo",
+   "Floods kill 19 in San Vicente, Manabí, Ecuador",
+   "Bus-truck collision kills 16 in Tzaneen, Limpopo, South Africa",
+   "Bus-truck collision kills 12 on E611 in Sharjah, UAE",
+   "Bus crash kills eight, injures 35 in Delhi",
+   "Marcos nominates Tito Sotto as VP replacing removed Sara Duterte"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s2: 1 undated non-official source(s) kept, flagged",
+  "s9: dropped (didn't pass the fact check)",
+  "sources: 1661 fresh items from 108/115 sources, 19 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 8,
+    "primary": 1,
+    "searches": 2,
+    "fetches": 8
+   },
+   "problems": [
+    "players[0]: The claims don't name the signatory 'Joint Secretary Sandeep N. Mahatme', and they don't give his job title. The detail is unsupported."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 11,
+    "primary": 1,
+    "searches": 6,
+    "fetches": 8
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 10,
+    "primary": 0,
+    "searches": 7,
+    "fetches": 9
+   },
+   "problems": [
+    "lesson.big_idea / takeaways[0] / reel idea line: The lesson says rivals 'avoid each other's homeland' and hit third countries instead. The claims show the oppos",
+    "for_you.text: 'No fuel-price change or Indian casualties were reported for 22 December' is a negative claim that no claim supports. The claims only cover the Ma"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 11,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 12
+   },
+   "problems": [
+    "thread_summary: It refers to a 'November 2026 Nvidia–Megaspeed scandal'. The claims don't link Nvidia to Megaspeed. They only report Huang's resignation and rei",
+    "lesson.example: The 'The fall' line reads '₹1,000 crore ÷ ₹20,000 crore = 5%'. This is confusing, because ₹1,000 crore is also the profit figure. The fall in va"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 7,
+    "primary": 2,
+    "searches": 3,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 4,
+    "primary": 0,
+    "searches": 1,
+    "fetches": 4
+   },
+   "problems": [
+    "reel[0]: The reel says Hasina \"ruled Bangladesh for fifteen years.\" The claims say she was PM 1996–2001 and 2009–2024, and the 15 years refers only to the last ",
+    "reel[2] and views[0]: Both attribute \"forces will act against armed supporters, even at the risk of casualties\" to Zahed Ur Rahman. Claim k4 gives no speaker fo"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 11,
+    "sites": 7,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 4
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 6,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 7
+   },
+   "problems": [
+    "changed: It says the plenary 'adopted the nuclear measures flagged on 14 December'. The claims say only that Kim pledged to expand forces and cited unspecified ",
+    "next.unknowns[3]: It mentions 'Trump's troop threat'. No claim says Trump made any troop threat, so this introduces an unsupported fact. Cut it."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "demote",
+   "research": {
+    "claims": 16,
+    "sites": 9,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 4
+   },
+   "problems": [
+    "what_happened: The text says CNBC, The Guardian and Bloomberg all reported it as the 'first' full recovery. The Bloomberg claim (k5) only says SpaceX 'recovered",
+    "reel[3]: The reel line repeats the same overstatement. Bloomberg's headline in k5 does not say 'first', so it should not be grouped with CNBC and The Guardian a"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 5,
+    "primary": 5,
+    "searches": 1,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "r1",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 9,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 7
+   },
+   "problems": [
+    "reel: The what_happened block says companies worth ₹1,001–4,000 crore may choose either the SME platform or the Main Board. The reel gives only the 'up to ₹1,00"
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 39.7,
+  "triage": 30.0,
+  "merge": 2.9,
+  "scout": 29.2,
+  "editor": 87.4,
+  "stories+sections": 1512.9
+ },
+ "usage": {
+  "calls": 94,
+  "failures": 0,
+  "cost_usd": 22.519,
+  "seconds": 6645.9,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0264,
+    "seconds": 8.0,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7058,
+    "seconds": 181.4,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0457,
+    "seconds": 2.9,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.2636,
+    "seconds": 29.2,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4215,
+    "seconds": 87.4,
+    "failures": 0
+   },
+   "research": {
+    "calls": 18,
+    "cost_usd": 3.0816,
+    "seconds": 1103.3,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 11,
+    "cost_usd": 7.1953,
+    "seconds": 2558.8,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 25,
+    "cost_usd": 1.9814,
+    "seconds": 342.0,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 14,
+    "cost_usd": 5.5914,
+    "seconds": 1268.7,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 14,
+    "cost_usd": 3.2056,
+    "seconds": 1064.3,
+    "failures": 0
+   }
+  }
+ }
+}
