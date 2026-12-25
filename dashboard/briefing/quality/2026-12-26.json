@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T04:33+05:30",
+ "status": "failed",
+ "stage": "build",
+ "notes": [
+  "sources: 1413 fresh items from 108/115 sources, 21 Wikipedia events, 2 market quotes",
+  "FAILED: RuntimeError: privacy check failed: contains an email address"
+ ],
+ "timings": {
+  "gather": 28.4,
+  "triage": 31.5,
+  "merge": 3.7,
+  "scout": 28.6,
+  "editor": 97.2,
+  "stories+sections": 1476.5
+ },
+ "usage": {
+  "calls": 98,
+  "failures": 0,
+  "cost_usd": 24.452,
+  "seconds": 7230.1,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0272,
+    "seconds": 9.9,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7018,
+    "seconds": 189.6,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0467,
+    "seconds": 3.7,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.3314,
+    "seconds": 28.6,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.4712,
+    "seconds": 97.2,
+    "failures": 0
+   },
+   "research": {
+    "calls": 21,
+    "cost_usd": 3.9327,
+    "seconds": 1388.9,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 11,
+    "cost_usd": 7.3518,
+    "seconds": 2613.7,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 26,
+    "cost_usd": 2.1445,
+    "seconds": 387.2,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 15,
+    "cost_usd": 6.3546,
+    "seconds": 1478.9,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 13,
+    "cost_usd": 3.0898,
+    "seconds": 1032.5,
+    "failures": 0
+   }
+  }
+ }
+}
