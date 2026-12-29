@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T04:35+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-29T03:05+05:30",
+  "end": "2026-12-30T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1169,
+  "items": 1491
+ },
+ "sources": {
+  "ok": 102,
+  "total": 115,
+  "failed": [
+   "Beat: Disasters: HTTP 429",
+   "Beat: Economic data: HTTP 429",
+   "Beat: India's neighbours: HTTP 429",
+   "Beat: Parliament: HTTP 429",
+   "Beat: Wars & ceasefires: HTTP 429",
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "GN — AI: HTTP 429",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-29",
+  "total": 24,
+  "matched": 6,
+  "misses": [
+   "Saudi airstrike in Mocha, Yemen kills 28 per Houthi media",
+   "Gaza death toll surpasses 75,000",
+   "Russian drone strikes kill eight in Kyiv and Barvinkove",
+   "Russian drone strike on bomb shelter in Shostka kills three",
+   "Seven killed in clashes between Awami League, BNP and police en route to Benapole",
+   "Truck crash in Niger State, Nigeria kills 41",
+   "Embraer 145 crash near Owerri airport, Nigeria kills four",
+   "Six killed as vehicle carrying cricketers hits truck in Kurnool",
+   "Thai Supreme Court suspends 25 senators over 2024 Senate election",
+   "Saddam Haftar sworn in as Libyan Arab Armed Forces commander-in-chief"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s1: 1 undated non-official source(s) kept, flagged",
+  "s3: dropped (didn't pass the fact check)",
+  "s6: 1 undated non-official source(s) kept, flagged",
+  "s7: 1 undated non-official source(s) kept, flagged",
+  "s10: 1 undated non-official source(s) kept, flagged",
+  "sources: 1491 fresh items from 102/115 sources, 32 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 27,
+    "sites": 10,
+    "primary": 1,
+    "searches": 4,
+    "fetches": 7
+   },
+   "problems": [
+    "views[3] (Chuck Schumer): The quote 'reckless military adventurism' is not in any claim. k17 only says Schumer said Senate Democrats would file a war powers res",
+    "reel[15]: The reel attributes 'reckless military adventurism' to Schumer, and the views card repeats it. No claim supports the characterisation.",
+    "views[4] (Thune and Jordan): The view that the strikes were 'needed to stop the Cuban drone and missile threat' is not in k18. k18 only says they backed the str"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 13,
+    "sites": 9,
+    "primary": 3,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [
+    "facts:numbers: numbers not found in the claims: 40"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "demote",
+   "research": {
+    "claims": 17,
+    "sites": 9,
+    "primary": 1,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [
+    "why_chain[3]: The step says 'Each attack is then read as revenge' and ties it to the 28 December attack. The claims only say a Kuki organisation blamed a Naga m",
+    "reel[10]: The reel line 'Four: each attack is read as revenge… Three days later came this attack' carries the same unsupported revenge link. Soften it and say t",
+    "history: timeline entries without a year (1800s): give each turning point its year",
+    "facts:numbers: numbers not found in the claims: 1800, 1960, 69"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 21,
+    "sites": 11,
+    "primary": 5,
+    "searches": 8,
+    "fetches": 8
+   },
+   "problems": [
+    "reel[4]: The timeline entry says \"First hike in four years\". The claims say \"nearly four years\" (k6), so this overstates it."
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 12,
+    "primary": 3,
+    "searches": 9,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 23,
+    "sites": 11,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 13
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 8,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 11
+   },
+   "problems": [
+    "reel: Narration is about 1073 words. The target is 450–950. Trim it, for example by shortening the history section or the repeated lesson recap.",
+    "reel: narration 1073 words; aim for 450–950"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 7,
+    "primary": 0,
+    "searches": 5,
+    "fetches": 7
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 13,
+    "sites": 6,
+    "primary": 3,
+    "searches": 3,
+    "fetches": 2
+   },
+   "problems": [
+    "lesson.practice: The practice question says Spain's \"fire weather\" is expected about every six years. The claim (k2) says the fires are expected about every six",
+    "reel[18]: The reel says Spain's \"fire weather now comes about every six years\" and was once in about 120 years in the cooler world. The claims give the six-year"
+   ],
+   "error": null
+  },
+  {
+   "slot": "r1",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 8,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [
+    "question: The question says 'as Parliament's session ends'. The story's own unknowns say the session's official end date is unconfirmed, and no claim says the s"
+   ],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.7,
+  "triage": 32.9,
+  "merge": 3.1,
+  "scout": 17.7,
+  "editor": 112.0,
+  "stories+sections": 1594.0
+ },
+ "usage": {
+  "calls": 89,
+  "failures": 0,
+  "cost_usd": 23.865,
+  "seconds": 7301.2,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0349,
+    "seconds": 12.6,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.693,
+    "seconds": 176.4,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0448,
+    "seconds": 3.0,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.1703,
+    "seconds": 17.7,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.5012,
+    "seconds": 112.0,
+    "failures": 0
+   },
+   "research": {
+    "calls": 18,
+    "cost_usd": 3.694,
+    "seconds": 1233.9,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 11,
+    "cost_usd": 8.5302,
+    "seconds": 3081.7,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 22,
+    "cost_usd": 1.845,
+    "seconds": 324.7,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 11,
+    "cost_usd": 4.8501,
+    "seconds": 1152.4,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 15,
+    "cost_usd": 3.501,
+    "seconds": 1186.3,
+    "failures": 0
+   }
+  }
+ }
+}
