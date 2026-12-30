@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T04:23+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-30T03:05+05:30",
+  "end": "2026-12-31T04:05+05:30"
+ },
+ "counts": {
+  "stories": 9,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1277,
+  "items": 1601
+ },
+ "sources": {
+  "ok": 107,
+  "total": 115,
+  "failed": [
+   "Beat: Defence & security: HTTP 429",
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-30",
+  "total": 17,
+  "matched": 1,
+  "misses": [
+   "At least 23 killed in snow avalanches and rockslide in Jammu and Kashmir after record snowfall",
+   "Tamil Nadu declares drought emergency in all 38 districts, Rs 6,000 crore relief"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "s3: source dated in the future (https://www.freemalaysiatoday.com/category/highlight/2026/12/31/india-forms-panel-to-redraw-electoral-boundaries-under-modi-s-overhaul)",
+  "s3: dropped (didn't pass the fact check)",
+  "s5: 5 undated non-official source(s) kept, flagged",
+  "sources: 1601 fresh items from 107/115 sources, 29 Wikipedia events, 2 market quotes",
+  "s1: reel stays in English (scene 14: numbers not in the English script or the story: 538)"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 23,
+    "sites": 9,
+    "primary": 0,
+    "searches": 7,
+    "fetches": 9
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 4,
+    "primary": 0,
+    "searches": 0,
+    "fetches": 3
+   },
+   "problems": [
+    "players[3]: Ushakov is called a 'Kremlin foreign policy aide'. The claims only say 'Kremlin aide', so 'foreign policy' is an unsupported job title.",
+    "lesson.steps[2]: The step says heavy attacks 'often come just before a pause' because each side wants its best position, and ties this to Russia's strike. The c"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 5,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 5
+   },
+   "problems": [
+    "history.timeline[4]: The timeline dates the 84th Amendment to 'Jul 2002'. The claim only says 2002. July 2002 is when the fourth commission was set up, not when",
+    "reel[10]: Calls Kharge the commission's 'sharpest critic'. The claims only say he called it a potential rubber-stamp commission. Nothing makes him the sharpest "
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 19,
+    "sites": 9,
+    "primary": 0,
+    "searches": 6,
+    "fetches": 9
+   },
+   "problems": [
+    "players[1] and reel players line: The UNC is called the 'Apex Naga body' and 'the top Naga body'. No claim says this. The claims only say the UNC blamed Kuki mi"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 7,
+    "primary": 1,
+    "searches": 7,
+    "fetches": 8
+   },
+   "problems": [
+    "players[0] (Omar Abdullah); reel players slide: The claims never name Omar Abdullah or call him Chief Minister. They also don't say he announced the Tulail aird",
+    "dates: relative date 'Today': use an absolute date"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 13,
+    "primary": 2,
+    "searches": 7,
+    "fetches": 2
+   },
+   "problems": [
+    "players[1] (Ministry of Petroleum and Natural Gas): The only claim naming the Petroleum Ministry (k20) is from 1 January 2026, so it is old background. The entr",
+    "misconception.fact: The line on market-linked commercial LPG prices cites k20, a January 2026 statement, next to the 30 December 2026 clarification. This blends"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 9,
+    "primary": 5,
+    "searches": 5,
+    "fetches": 6
+   },
+   "problems": [
+    "reel: The blocks make two points that the reel leaves out. One is the analogy of two banks, in New York and Mumbai, with its caveat that real investors also wei"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 13,
+    "sites": 8,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 5
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 23,
+    "sites": 10,
+    "primary": 0,
+    "searches": 7,
+    "fetches": 11
+   },
+   "problems": [
+    "lesson: The lesson is 581 words and the limit is 180–520. Cut some text, for example from the steps or the example notes.",
+    "lesson.apply: The claim that the President's signature is 'the hardest stage to predict' goes beyond the claims. They only say the Trump administration resists ",
+    "lesson: 581 words; the lesson should be 180–520"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 14,
+    "sites": 8,
+    "primary": 1,
+    "searches": 3,
+    "fetches": 3
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 23.0,
+  "triage": 31.3,
+  "merge": 3.0,
+  "scout": 18.6,
+  "editor": 124.9,
+  "stories+sections": 863.9
+ },
+ "usage": {
+  "calls": 82,
+  "failures": 0,
+  "cost_usd": 19.876,
+  "seconds": 6003.7,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0301,
+    "seconds": 9.7,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.7018,
+    "seconds": 181.6,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0458,
+    "seconds": 3.0,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.1737,
+    "seconds": 18.6,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.5424,
+    "seconds": 124.9,
+    "failures": 0
+   },
+   "research": {
+    "calls": 19,
+    "cost_usd": 3.4719,
+    "seconds": 1089.4,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 6.3603,
+    "seconds": 2341.4,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 19,
+    "cost_usd": 1.5358,
+    "seconds": 259.0,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 13,
+    "cost_usd": 3.0343,
+    "seconds": 1017.9,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 9,
+    "cost_usd": 3.9799,
+    "seconds": 958.3,
+    "failures": 0
+   }
+  }
+ }
+}
