@@ -1,0 +1,274 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T04:25+05:30",
+ "status": "complete",
+ "window": {
+  "start": "2026-12-31T03:05+05:30",
+  "end": "2027-01-01T04:05+05:30"
+ },
+ "counts": {
+  "stories": 10,
+  "briefs": 0,
+  "also": 0,
+  "planned_stories": 10,
+  "planned_briefs": 0,
+  "clusters": 1169,
+  "items": 1554
+ },
+ "sources": {
+  "ok": 105,
+  "total": 115,
+  "failed": [
+   "Business Standard: HTTP 403",
+   "CNBC Economy: HTTP 403",
+   "Google News — F1 driver market: HTTP 429",
+   "Guardian Business: HTTP 403",
+   "Guardian Environment: HTTP 403",
+   "Guardian Technology: HTTP 403",
+   "Guardian World: HTTP 403",
+   "NPR World: HTTP 403",
+   "RBI Press: HTTP 404",
+   "ThePrint: ReadTimeout: HTTPSConnectionPool(host='theprint.in', port=443): Read timed out. (read timeout=15)"
+  ]
+ },
+ "recall": {
+  "edition": "2026-12-31",
+  "total": 17,
+  "matched": 1,
+  "misses": [
+   "Ukrainian strike in Lgov, Kursk kills at least 18, injures 40+",
+   "Russia and Ukraine exchange 350 POWs each, first stage of 1,400 exchange",
+   "Flood death toll rises to 123, eight missing"
+  ]
+ },
+ "fallback_plan": false,
+ "notes": [
+  "sources: 1554 fresh items from 105/115 sources, 22 Wikipedia events, 2 market quotes"
+ ],
+ "stories": [
+  {
+   "slot": "s1",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 9,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s2",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 14,
+    "primary": 0,
+    "searches": 9,
+    "fetches": 9
+   },
+   "problems": [
+    "check.q: The question says no new oil supply was reported lost that day. The claims say Iran's military reported seven more oil tankers hit mines near Hormuz ov",
+    "lesson.apply: It says 'No new barrels were lost'. The claims don't support this, and Iran reported tankers hitting mines near Hormuz. Say instead that the Red S"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s3",
+   "status": "ok",
+   "research": {
+    "claims": 17,
+    "sites": 7,
+    "primary": 0,
+    "searches": 4,
+    "fetches": 3
+   },
+   "problems": [
+    "facts:numbers: numbers not found in the claims: 2020, 2021"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s4",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 6,
+    "primary": 0,
+    "searches": 1,
+    "fetches": 5
+   },
+   "problems": [
+    "history: The text says the 1947 events \"left Gurez on India's side of the Line of Control\". The claims only say Operation Eraze aimed to recapture Gurez and par"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s5",
+   "status": "ok",
+   "research": {
+    "claims": 13,
+    "sites": 7,
+    "primary": 0,
+    "searches": 2,
+    "fetches": 3
+   },
+   "problems": [
+    "lesson: The lesson is 588 words, over the 180–520 limit. Trim it, for example by shortening the steps or the apply text.",
+    "lesson: 588 words; the lesson should be 180–520"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s6",
+   "status": "ok",
+   "research": {
+    "claims": 15,
+    "sites": 7,
+    "primary": 2,
+    "searches": 1,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s7",
+   "status": "ok",
+   "research": {
+    "claims": 20,
+    "sites": 9,
+    "primary": 0,
+    "searches": 3,
+    "fetches": 2
+   },
+   "problems": [
+    "history.timeline[3] and reel[6].timeline: The timeline dates Russia's recognition of the two 'republics' to 'Feb 2022'. Claim k18 only says 'early 2022', so the"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s8",
+   "status": "ok",
+   "research": {
+    "claims": 18,
+    "sites": 6,
+    "primary": 1,
+    "searches": 6,
+    "fetches": 6
+   },
+   "problems": [
+    "history.timeline[0] / reel[5].timeline[0]: The claims say Shor's algorithm was published in the 'mid-1990s'. They give no exact year, so '1995' is not supported",
+    "reel[18] (views): 'Here's what each side says' implies opposing camps. In the claims, Anthropic/OpenAI and US officials broadly agree: no widespread threat, but",
+    "for_you.text / reel[19]: 'The fix sits with banks and app makers, not you' is not in the claims. No claim says who must do the fixing or that ordinary users hav",
+    "facts:numbers: numbers not found in the claims: 1995"
+   ],
+   "error": null
+  },
+  {
+   "slot": "s9",
+   "status": "ok",
+   "research": {
+    "claims": 22,
+    "sites": 12,
+    "primary": 1,
+    "searches": 8,
+    "fetches": 6
+   },
+   "problems": [],
+   "error": null
+  },
+  {
+   "slot": "s10",
+   "status": "ok",
+   "research": {
+    "claims": 16,
+    "sites": 8,
+    "primary": 8,
+    "searches": 4,
+    "fetches": 2
+   },
+   "problems": [],
+   "error": null
+  }
+ ],
+ "sections": null,
+ "timings": {
+  "gather": 28.5,
+  "triage": 29.9,
+  "merge": 3.2,
+  "scout": 33.0,
+  "editor": 107.7,
+  "stories+sections": 978.2
+ },
+ "usage": {
+  "calls": 88,
+  "failures": 0,
+  "cost_usd": 22.445,
+  "seconds": 6710.5,
+  "by_role": {
+   "recall": {
+    "calls": 1,
+    "cost_usd": 0.0267,
+    "seconds": 8.2,
+    "failures": 0
+   },
+   "triage": {
+    "calls": 8,
+    "cost_usd": 0.6817,
+    "seconds": 178.9,
+    "failures": 0
+   },
+   "same_story": {
+    "calls": 1,
+    "cost_usd": 0.0464,
+    "seconds": 3.2,
+    "failures": 0
+   },
+   "scout": {
+    "calls": 1,
+    "cost_usd": 0.3327,
+    "seconds": 33.0,
+    "failures": 0
+   },
+   "editor": {
+    "calls": 1,
+    "cost_usd": 0.509,
+    "seconds": 107.7,
+    "failures": 0
+   },
+   "research": {
+    "calls": 17,
+    "cost_usd": 3.1297,
+    "seconds": 1010.0,
+    "failures": 0
+   },
+   "writer": {
+    "calls": 10,
+    "cost_usd": 7.318,
+    "seconds": 2608.5,
+    "failures": 0
+   },
+   "checker": {
+    "calls": 21,
+    "cost_usd": 1.7607,
+    "seconds": 324.2,
+    "failures": 0
+   },
+   "fixer": {
+    "calls": 11,
+    "cost_usd": 4.7396,
+    "seconds": 1119.7,
+    "failures": 0
+   },
+   "hinglish": {
+    "calls": 17,
+    "cost_usd": 3.9005,
+    "seconds": 1317.0,
+    "failures": 0
+   }
+  }
+ }
+}
